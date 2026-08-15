@@ -60,6 +60,7 @@ weather, architecture. Avoid faces/figures (AI mangles them).
 | Occasion / mood set     | a single immersive scene of that occasion (dinner, drive) |
 | Live cuts (Recipe 22)   | one immersive stage/venue scene — instruments and light, no crowd |
 | Instrument portrait (30)| the instrument itself, single and central, against a horizon that shifts across scenes left-to-right |
+| Producer / label (31)   | one room, empty — the single space every record on the playlist passed through |
 
 ## Conventions
 

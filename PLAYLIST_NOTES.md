@@ -10,6 +10,66 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 The room Dave Cobb built
+**Link:** https://open.spotify.com/playlist/2GG66xLF8zDo4aVfU6kRxH
+**Built:** 2026-08-15 · **Recipe:** 31 — Producer signature (first run of the recipe) · **14 tracks**
+
+**Why these:** First run of Recipe 31, and the anchor picked itself. Two of the top three
+long-term artists — Isbell and Sturgill — made their defining records in the same room with
+the same producer, and so did Brandi Carlile, who's also top-20. Dave Cobb isn't a guess or
+a similarity edge; he's a credit sitting under a third of the americana shelf, and following
+it reaches artists no similarity graph connects, because a producer's records share a room
+long before they share a genre tag.
+
+**The fingerprint** — three traits that recur across all fourteen years:
+- **Live-tracked bands, minimal overdubs.** Cobb cuts the band playing together and keeps the
+  take. Bleed between mics is the point, not a defect to be fixed.
+- **Dry, close, un-gated drums.** No 1980s reverb tail, no sample replacement — the kit sounds
+  like a kit in a room with a wood floor. It's the fastest way to hear his hand.
+- **One voice, forward and unsweetened.** Vocals sit high with visible breath and room tone.
+  Almost no doubling, almost no tuning. "Cover Me Up" is the extreme case and the reason
+  Southeastern sounds the way it does.
+
+A fourth, quieter one: he tends to *subtract*. Where Nashville adds a string pad, Cobb leaves
+the hole.
+
+**Structured chronologically** — this is a career, so it reads as one:
+
+1. Shooter Jennings — 4th of July (2005) · *Put the "O" Back in Country* — the first big one
+2. Whiskey Myers — Ballad of a Southern Man (2011) · *Firewater*
+3. Jason Isbell — Cover Me Up (2013) · *Southeastern* — **known anchor**, the room at its barest
+4. Sturgill Simpson — Turtles All the Way Down (2014) · *Metamodern Sounds* — **known anchor**
+5. Nikki Lane — Right Time (2014) · *All or Nothin'*
+6. Rival Sons — Open My Eyes (2014) · *Great Western Valkyrie* — proof it isn't a country trick
+7. Anderson East — Satisfy Me (2015) · *Delilah* — the soul detour
+8. A Thousand Horses — Smoke (2015) · *Southernality*
+9. Lori McKenna — Wreck You (2016) · *The Bird & the Rifle* — the subtraction trait, naked
+10. Ashley Monroe — Hands on You (2018) · *Sparrow*
+11. Amanda Shires — Parking Lot Pirouette (2018) · *To the Sunset*
+12. John Prine — Summer's End (2018) · *The Tree of Forgiveness*
+13. The Highwomen — Redesigning Women (2019) · *The Highwomen*
+14. Yola — Faraway Look (2019) · *Walk Through Fire* — the furthest the room ever traveled
+
+**Filtering:** 12 of 14 are new to the ledger. `--new-only` correctly skipped four as
+already-known (Isbell, Sturgill, Anderson East, The Highwomen — the latter two through the
+Carlile/Shires side of the library rather than direct plays), logging 10.
+
+**Tweaks:** Chris Stapleton's *Traveller*, Colter Wall's self-titled, Zac Brown Band's
+*The Foundation* and Brent Cobb's *Shine On Rainy Day* are all Cobb records and all deliberately
+cut — already in the ledger or the taste dump, so they'd pad the run without adding anything.
+Marcus King's *El Dorado* (2020) and Lake Street Dive's *Side Pony* (2016) were cut for the same
+reason, though *Side Pony* is the best argument that Cobb isn't only an americana producer.
+If the set feels too rootsy, swap A Thousand Horses for Lake Street Dive's "Call Off Your Dogs."
+The recipe's obvious sequel is the counter-anchor: **Ferguson & Ross-Spang** — Isbell's *Weathervanes*
+and Sturgill's *A Sailor's Guide* both left Cobb, and hearing the same two artists in a
+different room is the sharpest possible test of whether the fingerprint is real.
+
+**Cover:** a vintage ribbon microphone and an amp in the corner of a warm empty studio live
+room, late light across the floorboards — the producer-signature composition (one room many
+records passed through); amber and gold, impasto oil, no text, seed 88214.
+
+---
+
 ## 🤖 Canon crawl — a path through the 300
 **Link:** https://open.spotify.com/playlist/5r923jFJaJAPxKyWLNtdI2
 **Built:** 2026-08-02 · **Recipe:** 35 — Canon crawl (first run of the recipe) · **16 tracks**
