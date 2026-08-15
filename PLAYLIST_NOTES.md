@@ -10,6 +10,76 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 Wordless — the voice removed
+**Link:** https://open.spotify.com/playlist/0KO8cLKGHu5Ff9YQUGrEhQ
+**Built:** 2026-08-15 · **Recipe:** 33 — Wordless (first run of the recipe) · **15 tracks**
+
+**Why these:** Recipe 33 is a one-axis experiment, not a reach. The profile is overwhelmingly
+lyric-forward — narrative songwriting is the spine of nearly everything in heavy rotation —
+which means the wordless half of music is under-sampled by *habit*, not by taste. So: remove
+the lead vocal, keep every other preference intact (acoustic string texture, live playing,
+harmonic warmth, groove). That's a much better bet than a genuine anti-bubble reach.
+
+**What the lyric was carrying, and what stands in for it.** For this listener the voice
+delivers narrative and intimacy — a person in the room. So the set is built almost entirely
+from **melody-led playing that phrases like singing**, not texture. Every pick has something
+doing the job a voice would: Jerry Douglas's dobro and Ry Cooder's slide both bend and slur
+like speech; Yusef Lateef's flute states a melody as plainly as a lyric; the Stax and Daptone
+sides put the horn line where the hook would be. Ambient is capped at 2 and both sit at the
+very end, after the voice-substitute has already done its work.
+
+**Laddered outward, the way Recipe 1 does it** — each rung one step further from the library:
+
+*Rung 1 — string band (one step out; this is already the shelf, minus the singing):*
+1. Nickel Creek — Scotch & Chocolate · *Why Should the Fire Die?* — **known anchor**
+2. Tony Rice — Manzanita (1979) — the flatpicking source text
+3. Punch Brothers — Flippen (The Flip)
+4. Béla Fleck and the Flecktones — Sinister Minister
+5. Jerry Douglas — Patrick Meets the Brickbats · *Lookout for Hope*
+
+*Rung 2 — solo/slide guitar, where the melody carries alone:*
+6. William Tyler — Highway Anxiety · *Modern Country* — americana with the singer subtracted
+7. Ry Cooder — Paris, Texas (1985) — the hinge into film score
+
+*Rung 3 — instrumental soul, the groove taking over from the melody:*
+8. Booker T. & the M.G.'s — Time Is Tight
+9. Menahan Street Band — Make the Road by Walking
+10. El Michels Affair — C.R.E.A.M. · *Enter the 37th Chamber* — the tie back to the hip-hop
+    half of the library: a Wu-Tang song with the rapping replaced by strings
+
+*Rung 4 — jazz that sings:*
+11. Yusef Lateef — Love Theme from Spartacus · *Eastern Sounds*
+12. Keith Jarrett — Köln, January 24, 1975, Part II c — **known anchor**, and the shortest
+    movement of the four (6:54) so it fits a playlist slot
+
+*Rung 5 — the far end:*
+13. Explosions in the Sky — Your Hand in Mine — **known anchor**
+14. Nils Frahm — Says · *Spaces* (ambient 1 of 2)
+15. Jóhann Jóhannsson — Flight from the City · *Orphée* (ambient 2 of 2)
+
+**Filtering:** 12 of 15 new to the ledger; `--new-only` skipped the three known anchors
+(Nickel Creek, Keith Jarrett, Explosions in the Sky), which are deliberately there as proof
+the thread starts on home ground.
+
+**Verification catches — the recipe's trap categories are real.** Keith Jarrett's "Pt. II c"
+first resolved to *Around the Köln Concert, Vol. 1 (Dezember 15, 2006)*, a different release
+entirely, and the loose fallback then returned Part I (26 minutes) instead. Fixed by listing
+*The Köln Concert*'s tracks directly and taking the URI off the real album. No karaoke or
+"instrumental version" masters got through — every album field was checked.
+
+**Tweaks:** Alice Coltrane, Kamasi, Colin Stetson, Mogwai, Sigur Rós, Hiroshi Yoshimura and
+Rodrigo y Gabriela are all obvious Recipe 33 picks and all already in the ledger from earlier
+runs, which is why the set leans string-band and soul rather than spiritual jazz — that lane
+is largely spent. Marisa Anderson and Dirty Three were cut for length and would be the first
+two added back. The sequel worth building is the inverse: **a cappella / voice-only**, same
+one-axis logic pointed the other way.
+
+**Cover:** an empty lit theatre stage, no performer — the voice-removed composition. Note the
+style drifted: four generations all came back photoreal rather than impasto, so this one is
+off-brand for the painterly system. Worth a retry with a different seed. Seed 5507.
+
+---
+
 ## 🤖 The room Dave Cobb built
 **Link:** https://open.spotify.com/playlist/2GG66xLF8zDo4aVfU6kRxH
 **Built:** 2026-08-15 · **Recipe:** 31 — Producer signature (first run of the recipe) · **14 tracks**

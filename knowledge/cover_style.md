@@ -61,9 +61,17 @@ weather, architecture. Avoid faces/figures (AI mangles them).
 | Live cuts (Recipe 22)   | one immersive stage/venue scene — instruments and light, no crowd |
 | Instrument portrait (30)| the instrument itself, single and central, against a horizon that shifts across scenes left-to-right |
 | Producer / label (31)   | one room, empty — the single space every record on the playlist passed through |
+| Wordless (33)           | a performance space with the performer absent — the vacant center is the subject |
 
 ## Conventions
 
 - **Seed:** record the `--seed` used per cover so a cover can be regenerated identically.
 - **One subject, uncluttered.** A single strong image beats a busy collage at thumbnail size.
 - **No text, ever** — the playlist name carries the words; the cover is pure atmosphere.
+- **Rooms and interiors resist the painterly style.** Empty-room and stage subjects come back
+  photoreal no matter how the style line is weighted (four attempts on the Recipe 33 cover,
+  2026-08-15, all photoreal). Instruments, landscapes and weather take the impasto treatment
+  readily. If a composition rule calls for a space, expect to fight for it or accept the drift.
+- **Vary the subject across covers, not just the palette.** "Instrument leaning against a wall
+  in warm light" is the generator's default attractor and two playlists in a row landed on it —
+  they read as the same record at thumbnail size. Check the previous cover before generating.
