@@ -10,9 +10,690 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 A Long Way to the Top — Bagpipes Go Everywhere
+**Link:** https://open.spotify.com/playlist/3ghk4pepvMYuNcrnR1nyN3
+**Built:** 2026-09-29 · **Recipe:** 30 — Instrument portrait (second run; the first was the horn) · **18 tracks**
+
+**Why these:** the ask was a *fun* bagpipe playlist. That points at the risk Recipe 30 warns
+about, the museum tour. The bagpipe's story is good because its reputation is so narrow.
+People think of funerals and tartan, but the same instrument is a Balkan dance machine, a
+jazz horn, a hard-rock hook and a nu-metal intro. So I followed the lineage but put the
+weight on the crossover stations, where the pipes show up somewhere nobody expects them.
+The one bridge to your own music is **Davy Spillane's "Atlantic Bridge,"** where uilleann
+pipes trade lines with **Béla Fleck** and **Jerry Douglas**.
+
+**Structure (lineage order: what the pipes are doing at each station):**
+- **Ceremony (1):** Royal Scots Dragoon Guards, "Amazing Grace." Great Highland pipes in
+  their best-known form: one melody over a fixed drone. It was a real UK #1 in 1972.
+- **The older, wider family (2–3):** Kostadin Varimezov, "Vodeno horo" (Bulgarian **gaida**,
+  playing fast ornamented dance rhythm rather than stately melody), and Susana Seivane's
+  Galician **gaita** muiñeiras.
+- **Ireland: pipes that play chords (4–6):** The Chieftains' "The Foxhunt." Paddy Moloney's
+  **uilleann** pipes, which are bellows-blown and have regulators that add chords, act out a
+  whole hunt with hounds and horn calls. Then The Bothy Band's reel set, then the Spillane,
+  Fleck and Douglas track, the point where the pipes reach Nashville.
+- **Jazz (7):** Rufus Harley, "Bagpipe Blues" (1965). Harley played Highland pipes as a
+  post-bop horn, with the drone working like a pedal point under modal blues.
+- **Pop and rock (8–10):** Wings' "Mull of Kintyre" (Campbeltown Pipe Band), AC/DC's "It's a
+  Long Way to the Top" (Bon Scott on pipes, trading riffs with the guitars), and **Big
+  Country's "In a Big Country," the joke station**: those "bagpipes" are Stuart Adamson's
+  guitars, played through effects to sound like pipes.
+- **Punk and metal (11–14):** Dropkick Murphys, The Real McKenzies, Korn's "Shoots and
+  Ladders" (Jonathan Davis plays the pipe intro), and Eluveitie's "Inis Mona." Here the pipes
+  play the riff over distortion. Inis Mona reuses the Breton tune "Tri Martolod."
+- **Electric pipes (15–17):** Hevia's "Busindre Reel," an Asturian gaita through a MIDI
+  controller that became a European pop hit; Peatbog Faeries' Celtic dance music; and the
+  Red Hot Chilli Pipers' live Smoke on the Water / Thunderstruck set, pipes as a stadium band.
+- **Modern return to the drone (18):** Brìghde Chaimbeul on Scottish smallpipes. Almost
+  minimalist, all drone and texture, ending where station 1 began.
+
+**Verify notes:** 26 candidates, 8 cut. Three were misses that came back as a different real
+track: Paddy Keenan's "The Long Note" returned **De La Soul's "Breakadawn,"** Carlos Núñez's
+"Mambo de la Gaita" returned a Venezuelan llanero track, and Breabach returned an unrelated
+band called Wreath. Three tracks verified but were cut on instrument grounds, per Recipe 30's
+guardrail: Alan Stivell's "Tri Martolod" (Celtic harp, not pipes, though its tune survives in
+the Eluveitie track), The Waterboys' "Fisherman's Blues" (fiddle), and Mànran's "Latha Math"
+(the band has a piper, but I couldn't confirm he's on that track). The other two cuts were a
+Peatbog Faeries duplicate and a Brìghde Chaimbeul title mismatch, which I kept at artist level
+because she is a solo smallpipes player. **Dropkick Murphys is the one pick that rests on
+memory:** the main riff is mandolin, and the pipes come in on the chorus. Swap it out if the
+pipes turn out to be buried. `--new-only` logged all 18 as new.
+
+**Possible tweaks:** add a Galician station anchored by **Carlos Núñez** (he's on Spotify;
+the title just missed). For a Breton station, add a bagad (a Breton pipe-and-bombarde band).
+For a party edit, drop stations 2–3 and 18 and lead with AC/DC.
+
+**Cover:** not set yet. The first generation (seed 4412) put a piper figure in the frame with
+a garbled face, which the style guide rules out. Seed 7731 read "bagpipes... tartan bag" literally and painted two purple backpacks on a moor, so avoid the word "bag" and describe the drones and chanter instead. Beyond those two, Pollinations returned **402
+Payment Required** on every retry. Planned prompt: one set of pipes alone on a mossy rock,
+empty glen fading to amber, heather purple and moss green (Recipe 30 composition rule).
+
+---
+
+## 🤖 Pumpkin Park Party
+**Link:** https://open.spotify.com/playlist/14HjSIh4WLZkzFTqMQjEaa
+**Built:** 2026-09-25 · **Recipe:** 13 — Occasion + 9 — Energy arc · **35 tracks · 2h00m**
+
+**The brief:** a 2-hour sixth-birthday party in a park, outdoors. The kids are mostly on the
+playground, with a pumpkin-painting table. Stated taste: she's into **KPop Demon Hunters** and
+**pop stars**. The mix should be kid-first but tolerable for parents, with a light fall touch
+at the pumpkin table and nothing spooky.
+
+**Taste rationale.** The household layer in `config/household_artists.txt` (Frozen, Moana,
+Bluey) was the starting guess, but she has moved on. Movie soundtracks weren't selected, so
+KPop Demon Hunters is the one soundtrack in the mix: six tracks, including TWICE's "Strategy"
+from the same film. "Pink Pony Club" (113 plays this year, the top track in the 2026
+history) and "Hot To Go!" gave Chappell Roan two seats. The adult-facing picks overlap
+deliberately with "Windows Down, Everybody Sings" (Hey Ya!, September, Linus and Lucy,
+Lovely Day). For a singalong crowd, songs everyone already knows are the goal.
+
+**Structure.**
+- **Arrival (1–6):** Happy → ABC → Shake It Off → Can't Stop the Feeling → Walking on
+  Sunshine → Hot To Go!
+- **Playground peak (7–15):** How It's Done, Dynamite, APT., Soda Pop, Espresso, Levitating,
+  Hey Ya!, Try Everything, Good Time.
+- **Pumpkin table (16–24):** September → Linus and Lucy → Better When I'm Dancin' (from the
+  Peanuts movie) → Lovely Day → Great Pumpkin Waltz → Harvest Moon, the only slow song, for
+  the painting lull → I'm a Believer → What It Sounds Like → Love Story.
+- **Second wind (25–32):** Pink Pony Club, Strategy, Dance the Night, Firework, Wannabe, Shut
+  Up and Dance, The Fate of Ophelia, Call Me Maybe.
+- **Finale (33–35):** **Golden** at the climax, then Celebration, then Here Comes the Sun to
+  send everyone home.
+
+**Verify notes.** 35/35 resolved. Three first matches picked the wrong version and were
+re-pinned. Levitating came back as the DaBaby feature (swapped for the album solo cut),
+Walking on Sunshine as the 2004 re-recording, and I'm a Believer as a 2006 alternate mix.
+Nothing was logged to the discovery ledger because this is an occasion set, not a discovery
+set. Borderline lyrics that were kept: Espresso (mild innuendo) and APT. (a drinking-game
+title that goes over kids' heads). Uptown Funk was left out over "hot damn."
+
+**Possible tweaks.** Move Golden to cake time if the cake lands before the end. Harvest Moon
+is the easiest cut if the energy dips. Swap in "Takedown" or "Your Idol" if she wants more
+KPDH (Your Idol is the villain song, so it's a bit dark).
+
+**Cover:** a close-up of a pink pumpkin on fallen gold maple leaves, with a teal pumpkin
+behind it. Seed 1206, with the prompt starting "close-up of a bright pink pumpkin covered in
+sky blue and gold polka dots, one short curved green stem, filling the frame…". The first
+cover (seed 2419, pumpkins fused together) was replaced after the user spotted a double stem.
+Lessons for this generator: multiple pumpkins fuse, stack, or turn into jack-o'-lanterns;
+"painted" placed late in the prompt is ignored (the pumpkins come back plain orange); and a
+named table takes over the frame. Lead with the colors, ask for a close-up of a single
+subject, and drop the furniture. Pollinations ignores `nologo` on the free tier, so the
+watermark is cropped off (top 91.5% center square, upscaled to 1024).
+
+---
+
+## 🤖 The Engine — wordless work  ·  🤖 The Sprint — wordless push
+**Links:** https://open.spotify.com/playlist/7foHTARZxaOxbIyJUQfh34 · https://open.spotify.com/playlist/5UPGXAwLzXRrgwMcmuyamu
+**Built:** 2026-09-21 · **Recipe:** 33 — Wordless ∪ 34 — Other tongues, sequenced with 9 — Energy arc · **27 tracks · 1h54m** and **19 tracks · 1h27m**
+
+**The brief:** focus music for work. Two stated constraints — *no English lyrics* (they pull
+attention), and *high BPM* ("I tend to work at the pace of the music"). Everything else open.
+
+**Why this recipe pair.** The constraint is "no English lyric," and there are exactly two ways
+to satisfy it: remove the lyric (Recipe 33) or change its language (Recipe 34). Neither alone
+covers the brief — 33's instrumental canon skews slow and textural, 34's singer-songwriter
+canon skews slower still — so this is their **union**, filtered by tempo, then finished by 9.
+Running them as a union rather than picking one is the only reason there's enough high-tempo
+material to fill two hours twice.
+
+**The reframe that did the work.** "High BPM" and "focus" are in tension, and taking the BPM
+request literally would have produced a bad playlist. Fast music that is also *eventful* —
+key changes, dynamic drops, a hook that resolves — hijacks attention harder than lyrics do.
+The variable that actually matters is **hypnotic repetition at tempo**: a groove that never
+resolves, so there is nothing for the ear to track. Tuareg assouf, Ethio-jazz, instrumental
+Afro-funk, Turkish psych and Japanese math rock are all built that way. Tempo was kept as the
+floor (no ballads anywhere) and repetition became the actual selection criterion.
+
+**The library already pointed here.** `recently_played` in the newest taste dump is almost a
+brief for this playlist on its own — Mdou Moctar, Innov Gnawa, Mulatu Astatke, The HU,
+Huun-Huur-Tu, Wardruna, Mariya Takeuchi, all in one recent run. This isn't a cold reach; it's
+the formalization of a lane already being circled. Two prior playlists were checked and
+avoided: the Paris banlieue set (2026-08-29) already owns non-English rap, and the blues/gospel
+river (2026-08-25) owns the roots lane.
+
+**Splitting into two, and why by function rather than genre.** The user said "playlists,"
+plural. The obvious split is instrumental vs. non-English-vocal, which is an *analyst's* split
+— it reflects how the set was built, not how it gets used. The useful split is by **what the
+work needs**: a default two-hour cruising set, and a faster gear for pushing. So The Engine is
+a sustained hypnotic plateau and The Sprint is harder and shorter, and each is a coherent
+listen rather than half of one.
+
+**Structure — The Engine (27):**
+- **Settle (1–3):** Khruangbin "Maria También," Hailu Mergia "Lala Belu," Menahan Street Band
+  "Make the Road by Walking." Grooving but unhurried — the on-ramp.
+- **Build (4–8):** Akalé Wubé, Gétatchèw Mèkurya, El Michels Affair, Surprise Chef, Los Mirlos'
+  "Sonido Amazónico." Ethio-jazz and instrumental funk, tempo climbing.
+- **The plateau (9–15) — the point of the whole playlist.** Seven straight of Tuareg assouf:
+  Tinariwen, Imarhan, Bombino, Tamikrest, Songhoy Blues, Mdou Moctar, Etran de L'Aïr. Tamasheq
+  and Songhay lyrics, circular guitar figures, no resolution for forty minutes. This is the
+  block that carries an actual work session.
+- **Peak (16–20):** the Turkish psych run — Altın Gün "Goca Dünya," Erkin Koray "Cemalim,"
+  Barış Manço "Alla Beyim," Selda Bağcan "İnce İnce Bir Kar Yağar," Altın Gün again. Highest
+  energy in the set and still entirely repetition-driven.
+- **Sustain and land (21–27):** Antibalas, Bixiga 70, Polyrhythmics, Ikebe Shakedown, The
+  Shaolin Afronauts, Orgone — long-form instrumental Afrobeat that keeps the pace without
+  peaking again — closing on Kikagaku Moyo's "Dripping Sun," the one track allowed to drift.
+
+**Structure — The Sprint (19):** opens acoustic-fast on Rodrigo y Gabriela's "Tamacun," through
+an instrumental math-rock run (CHON, LITE, Covet, toe, tricot, Polyphia) into heavy
+(Boris "Pink," Kel Assouf "Ténéré," Bab L' Bluz, Gaye Su Akyol), then Mongolian folk metal
+(The HU, Nine Treasures, Tengger Cavalry), and finishes on a Balkan brass acceleration —
+Taraf de Haïdouks "Turceasca," Fanfare Ciocărlia "Asfalt Tango," Goran Bregović "Kalashnikov,"
+"Iag Bari." The closing four get genuinely faster track over track; it ends at a run.
+
+**Tweaks and deliberate cuts.** 50/50 verified, zero misses — unusual, and probably because
+these are catalogue artists with stable single-album releases rather than the compilation
+thickets that broke the Paris and Joshua Tree runs. Four candidates were cut after verifying
+clean, all on fitness rather than availability: **Gojira "Flying Whales"** is a French band
+singing in English and simply fails the constraint — the reminder that "foreign band" and
+"non-English" are different tests; **Mono "Ashes in the Snow"** (12-minute slow build, wrong
+job); **Acid Mothers Temple "Pink Lady Lemonade"** (20-minute drone); **Melt-Banana "The Hive"**
+— fast and effectively wordless, but chaotic enough to fight focus rather than carry it,
+which is the same failure mode as an English lyric by another route. `--new-only` skipped
+Khruangbin, Mdou Moctar and The HU as already-known; 43 records logged. **Open question for
+the user:** the Turkish peak (16–20) is the one block with prominent lead vocals, and if it
+turns out that a *voice* is distracting regardless of language, that's the section to pull —
+Engine survives as a 22-track instrumental set without it.
+
+**Covers:** The Engine asked for a weaving loom with threads blurred into continuous motion
+(Recipe 9's rising form, bent toward a loop) and came back as a **hypnotic amber vortex** —
+better for the concept than the prompt was, and kept. Seed 7412. The Sprint is a storm front
+sweeping across a plain of windblown grass, the squall line rising then breaking toward the
+viewer — Recipe 9's arc read literally as weather. Seed 3308. Both first attempts, no text
+artifacts. Landscape and abstract motion continue to take the impasto treatment far better
+than the rooms and interiors that keep pulling photoreal.
+
+---
+
+## 🤖 Generator Party — Joshua Tree
+**Link:** https://open.spotify.com/playlist/2d4X5RgwENm9KgHrSocByg
+**Built:** 2026-09-09 · **Recipe:** 17 — Sound of a place, sequenced with 9 — Energy arc · **24 tracks · 1967→2019 · 1h57m**
+
+**Who it's for:** built as a gift for the user's brother, heading to Joshua Tree National Park
+for a weekend with friends. **This is the first playlist here not built from bgmaddox's taste
+dump** — the recipient's taste is unknown, so the anchor is entirely the place. Two standing
+conventions were deliberately suspended: candidates were *not* filtered against
+`known_artists` or the discovery ledger (those guards exist to find things new to *this*
+user, and are meaningless for someone else), and the picks were **not** written to
+`data/discovery_log.jsonl`. Logging them would have marked two dozen desert-rock artists as
+"already surfaced to the user" and suppressed them from his own future discovery runs —
+a silent corruption of the ledger's meaning.
+
+**Why this recipe:** the ask was "psychedelic-ish California desert," which sounds like a
+*vibe* brief but is actually a **place** brief — and Joshua Tree has a real, tightly-bound
+scene with a documented roster, so Recipe 17 applies literally rather than by metaphor. The
+alternative reading (Recipe 13, occasion) would have produced generic "desert vibes"; this
+produces the actual music of that actual sand.
+
+**The find that made it.** `genre-find "desert rock"` misses — there is no such everynoise
+genre. **`palm desert scene` is one**, and `genre-roster` returns 62 artists in centrality
+order whose head is the exact canon: Queens of the Stone Age, Eagles of Death Metal, Kyuss,
+Mark Lanegan, Fu Manchu, Brant Bjork, Desert Sessions, Yawning Man, Fatso Jetson. That roster
+did the work session knowledge would otherwise have guessed at.
+
+**The scene's binding thread** is what Recipe 17 asks you to name, and here it's unusually
+concrete — two things, both physical:
+- **The generator parties.** Before any of these bands had a label, kids from Palm Desert
+  hauled gas generators into the sand outside town and played until the fuel ran out. Mario
+  Lalli (Fatso Jetson) organized them; Gary Arce (Yawning Man) invented the reverb-drenched
+  instrumental style there. Kyuss grew directly out of those parties, and Queens of the Stone
+  Age grew out of Kyuss. The playlist opens with Arce and Lalli for that reason — the source,
+  not the famous descendants.
+- **Rancho de la Luna**, the studio in Joshua Tree itself, where the Desert Sessions records
+  were cut. "Crawl Home" is the most literally on-location track in the set.
+- Chris Goss (Masters of Reality) produced Kyuss *and* QOTSA and is the scene's connective
+  tissue — he's in at #18 as the invisible author rather than as a headliner.
+
+**Structure — the arc:**
+- **Arrival (1–4):** Yawning Man's "Perpetual Oyster," Fatso Jetson's "Magma," Kyuss's
+  "Gardenia," Sacri Monti. Instrumental, wide, hypnotic — sundown, before anything kicks in.
+- **Ignition (5–9):** "Green Machine," Fu Manchu's "King of the Road," Nebula, Brant Bjork,
+  Slo Burn (John Garcia's post-Kyuss band).
+- **Peak (10–15):** "Regular John" → "Demon Cleaner" → "No One Knows" → Eagles of Death Metal
+  → "Evil Eye" → Vista Chino. Six straight, windows down.
+- **Rancho / the long drift (16–18):** Desert Sessions' "Crawl Home," then Earthless's
+  14-minute "Uluru Rock" as the deliberate centerpiece jam — the long instrumental is a genre
+  convention, not an accident, and it goes exactly where a long jam belongs, after the peak.
+  Masters of Reality lands it.
+- **Night drive home (19–24):** Mark Lanegan, Night Beats, Allah-Las, Love's "Alone Again Or,"
+  "Riders on the Storm," and **Gram Parsons' "Return of the Grievous Angel"** as the closer —
+  Parsons died in Joshua Tree in 1973, and his body was stolen and burned at Cap Rock inside
+  the park. It's the single most Joshua-Tree-specific piece of music history that exists.
+
+**Verification — three real catches, all invisible to a URI-only check.** All 30 candidates
+returned URIs; `verify_detail` then killed three of them:
+- **Fatso Jetson "Nine Tenths of the Law" → Tame Impala, "I Don't Really Mind."** Wrong artist,
+  wrong song, real track.
+- **Unida "Nervous" → Malte Marten, "Nervous System Regulation."** Browsing the catalog
+  directly showed why: **Unida isn't on Spotify at all**, and the artist search resolves to
+  *Saulo Duarte e a Unidade*, a Brazilian band. Cut entirely rather than substituted.
+- **Osees "The Dream" → a live take** off *Levitation Sessions Vol. II*. Cut (SF garage-punk
+  was off-brief for the desert anyway).
+Fatso Jetson was recovered by browsing top tracks and taking "Magma" off *Toasted!* — squarely
+in the Man's Ruin-era scene window. Mondo Generator's only hit was an extended-version reissue
+and was dropped for the same reason.
+
+**Deliberate exclusions:** the Last.fm desert-psych lane off Yawning Man and Earthless is
+dominated by Europeans — Colour Haze (German), Causa Sui (Danish), Weedpecker (Polish),
+Naxatras (Greek), Somali Yacht Club (Ukrainian). All good, none Californian, all cut. The
+California psych that stayed is Earthless and Sacri Monti (both San Diego) and the LA elders.
+
+**Cover:** high desert at dusk under a starfield, empty sand to the horizon — Recipe 17's rule
+is *the place at its own eye level*, so no Joshua tree in frame and no park landmark, the same
+discipline the Paris cover needed. Seed 2456; seed 7719 was rejected for faint garbled
+lettering in the corner, and adding "no signature, no frame, no border" cleared it. Came back
+more photoreal than impasto — the documented drift.
+
+**Possible tweaks:** it's heavy by design. A mellower edit for the drive out drops Vista Chino,
+Mondo-adjacent heaviness and Lanegan, and leans on Yawning Man, Allah-Las and Chicano Batman
+(verified, held back). If he wants more: the whole 62-artist roster is available, and Spirit,
+The Byrds' "Eight Miles High" and Chicano Batman's "Black Lipstick" all verified clean.
+
+## 🤖 Windows Down, Everybody Sings
+**Link:** https://open.spotify.com/playlist/26kdZSERhy1uffkdxfFmCz
+**Built:** 2026-09-02 · **Recipe:** 13 — Occasion in *your* style, finished with 9 — Energy arc · **20 tracks · 1962→2021**
+
+**Why this recipe:** "family friendly, spanning eras and genres" is an *occasion* brief, not a
+discovery brief — which is exactly what Recipe 13 exists for, since Spotify's editorial
+"Family Road Trip" endpoints are dead to this app. The whole point of 13 is that the occasion
+gets bent through your own clusters instead of arriving generic, so this is a car full of
+Motown, Americana and bluegrass rather than a car full of kids' music.
+
+**The constraint that did the shaping.** Family-friendly is a *lyrical* filter, and it lands
+hardest on the cluster you'd otherwise lean on: your hip-hop cluster is your second-biggest
+(Eminem, Kendrick, Outkast, Gambino all in your long-term top 30) and almost none of it is
+clean. So hip-hop gets exactly one seat — "Hey Ya!", the one radio-safe Outkast record — and
+the energy it would have carried is redistributed to soul, Motown and funk instead. Two more
+casualties worth naming: Rateliff's "S.O.B." and Sturgill's "Turtles All the Way Down" are
+both obvious picks from your top artists and both were cut on lyrics; Rateliff kept his seat
+via "Coolin' Out."
+
+**Familiarity is the feature, not a miss.** `log-add --new-only` skipped 17 of 20 picks as
+already-known artists. On a discovery playlist that would be a failure; here it's the design —
+a singalong set only works if people already know the words. Only Sam Cooke, The Jackson 5 and
+Paul Simon logged as new to the ledger.
+
+**Structure — the arc (warm-up → peak → landing):**
+- **Warm-up (1–4):** Bill Withers "Lovely Day," Old Crow "Wagon Wheel," Sam Cooke "Twistin'
+  the Night Away," Childers "All Your'n." Warm, mid-tempo, everybody-knows-it.
+- **Build (5–10):** Stevie Wonder, Jackson 5, Paul Simon "You Can Call Me Al," Vampire
+  Weekend "A-Punk," "You're Welcome" from *Moana* as the deliberate kid moment, Elton John
+  "Crocodile Rock."
+- **Peak (11–15):** "September" → "Hey Ya!" → "Get Lucky" → Rateliff "Coolin' Out" → Billy
+  Strings "Away From the Mire." Three floor-fillers back to back, then bluegrass takes the
+  peak out.
+- **Landing (16–20):** Lake Street Dive, Avetts "Live and Die," Vince Guaraldi "Linus and
+  Lucy," Iz's "Over the Rainbow," Louis Armstrong "What a Wonderful World" as the closer.
+
+**Era spread:** 1962, '65, '67, '69, '70, '72, '77, '78, '86, '93, 2003, '04, '08, '12, '13,
+'16, '18, '19, '19, '21 — no decade from the '60s on goes unrepresented.
+
+**Verification:** 20/20 verified, zero misses. `verify_detail` run on the eight
+karaoke-collision risks (Iz, Guaraldi, Louis Armstrong, Sam Cooke, Jackson 5, Elton John,
+Dwayne Johnson, Outkast) — every one resolved to the canonical original album.
+
+**Cover:** open two-lane highway through summer fields at golden hour — Recipe 13's "single
+immersive scene of the occasion" rule, the occasion being the drive itself. Seed 3312.
+
+**Possible tweaks:** it skews American; a second pass could bend the global thread from your
+recent plays (Mdou Moctar, Innov Gnawa, Mulatu Astatke, The HU) into the build section — all
+instrumental-or-not-in-English, so all clean by default.
+
+## 🤖 De l'autre côté du périph — rap from the Paris banlieue
+**Link:** https://open.spotify.com/playlist/6vjnLoYYln9rLDNJPrKvdo
+**Built:** 2026-08-29 · **Recipe:** 17 — Sound of a place · **19 tracks · 1994→2024**
+
+**Why this recipe:** a trip to Paris in October. Recipe 17 is the only recipe anchored to a
+*where* rather than a what or a when — and it had never been run before this. It also had no
+data route until this session; step 2 used to just say "populate from session knowledge."
+
+**The finding that set the angle.** *The Sound of Paris FR* (everynoise's Every Place at Once,
+100 tracks) contains **no Piaf, no Gainsbourg, no Django, and no Daft Punk**. That is not an
+omission — the playlist ranks what a city *over-indexes* on relative to every other city, and
+the globally famous Paris exports don't over-index anywhere. What's left is overwhelmingly
+**rap from the banlieue**: NTM's "Seine Saint-Denis Style," Lunatic, Mafia K'1 Fry, 113,
+Tandem's "93 Hardcore." The postcard scenes are the ones the data argues against.
+
+**The correction that shaped it.** The obvious framing was "the 93" — Seine-Saint-Denis, the
+department NTM made famous. Checking origins in Wikidata and MusicBrainz broke that cleanly:
+**the biggest names aren't 93.** Mafia K'1 Fry, 113, Rohff and Kery James are **94**
+(Vitry/Orly). Booba is **92** — "92i" is literally his department code. Ärsenik and Sinik are
+**95** (Sarcelles); PNL is **91** (Corbeil-Essonnes). So the scene is the whole suburban ring,
+not one department, and the playlist says so.
+
+**The thread underneath it.** Birthplaces, pulled per artist: Kery James → Les Abymes,
+Guadeloupe. Rohff → Antananarivo, Madagascar. Oxmo Puccino → Ségou, Mali. Kaaris → Abidjan,
+Côte d'Ivoire. The department number is a *claimed* home; the actual origins trace the former
+French empire. That tension is the record.
+
+**Sequence** — strictly chronological, 1994→2024, so the beat migrates from boom-bap through
+the 2000s street-rap peak to trap and PNL's cloud-rap:
+
+| # | Track | Where |
+|---|---|---|
+| 1 | Ministère A.M.E.R. — Un été à la cité | Sarcelles, 95 |
+| 2 | Assassin — L'état assassine | Paris 18e |
+| 3 | Suprême NTM — Qu'est-ce qu'on attend | Saint-Denis, 93 |
+| 4 | Doc Gynéco — Dans ma rue | Clichy-sous-Bois, 93 |
+| 5 | Kheops / Oxmo Puccino — Mama Lova | Paris 19e (b. Mali) |
+| 6 | Ärsenik — Quelques gouttes suffisent | Sarcelles, 95 |
+| 7 | Ideal J — Hardcore | Orly, 94 |
+| 8 | Suprême NTM — Seine Saint-Denis Style | 93 |
+| 9 | 113 — Tonton du bled | Vitry-sur-Seine, 94 |
+| 10 | Lunatic — Le crime paie | Boulogne, 92 |
+| 11 | Rohff — Qui est l'exemple ? | Vitry, 94 (b. Madagascar) |
+| 12 | Mafia K'1 Fry — Pour ceux | Vitry/Orly, 94 |
+| 13 | Booba — N°10 | 92 |
+| 14 | Sinik — Une époque formidable | Sarcelles, 95 |
+| 15 | Tandem — 93 Hardcore | Aubervilliers, 93 |
+| 16 | Kery James — Banlieusards | Orly, 94 (b. Guadeloupe) |
+| 17 | Kaaris — Zoo | Sevran, 93 (b. Côte d'Ivoire) |
+| 18 | PNL — Le monde ou rien | Corbeil-Essonnes, 91 |
+| 19 | Hugo TSR — Mauvais endroit | Paris 18e |
+
+**Two nice accidents.** Ministère A.M.E.R.'s track sits on an album called ***95200*** —
+Sarcelles' postcode, the thread stated as a title. And Lunatic's "Le crime paie" only resolved
+on a compilation called *Boulbi neuf deux spécial Boulogne* — "Boulbi" is Boulogne, "neuf deux"
+is 92. The department number is in the metadata.
+
+**Verify caught two silent drifts** — the failure mode the recipe warns about. Ärsenik's "Boyz
+N The Hood" returned **Jay-Z's "Big Pimpin'"**; Lunatic's "Pas l'temps pour les regrets"
+returned an unrelated track called "Lunatic Dub." Both came back as apparent hits. Replaced
+with "Quelques gouttes suffisent" and "Le crime paie."
+
+**Scene discipline.** The everyplace list is *what Parisians play*, which is not the same as
+*what Paris produced* — IAM, Fonky Family, Psy 4 de la Rime, Shurik'n and Akhenaton all appear
+on it and are all **Marseille**. Excluded. Orelsan (Caen) excluded for the same reason.
+
+**Cover:** grand-ensemble slab blocks at dusk from beside a motorway, sodium windows, no
+landmark (`covers/periph.jpg`, seed 4471). Recipe 17's composition rule — newly added to
+`knowledge/cover_style.md` — is *the place at its own eye level, the famous view refused*. The
+first attempt (seed 9314) proved why the rule is needed: it returned a giant centered Eiffel
+Tower, the exact postcard the playlist argues against. Architecture came back photoreal rather
+than impasto, the documented drift.
+
+**Possible tweaks:** all 19 artists were new to the ledger, so this is a cold-start scene —
+if it lands, the obvious next pulls are IAM and Fonky Family as a **Marseille** counterpart
+(Recipe 17 again, different city), or Ideal J → Kery James's solo arc via Recipe 18.
+
+## 🤖 The river — blues, gospel & soul in order
+**Link:** https://open.spotify.com/playlist/1lrNpFhmTODnanPOVOrR1V
+**Built:** 2026-08-25 · **Recipe:** 14 — Genre chronology / lineage · **28 tracks · 1h31m**
+
+**Why this recipe:** the ask was "explore more soul, roots and blues — I've listened to quite a
+bit but without much direction or knowledge." That's not a discovery problem, it's a *map*
+problem, and Recipe 14 is the only recipe here whose deliverable is a map: it teaches a genre
+by walking it through time, and the chronological order **is** the product.
+
+**The diagnosis that shaped it.** Checking the taste dump first was the whole game. The
+known-artist set already contains Gary Clark Jr., Leon Bridges, Marcus King, Christone
+"Kingfish" Ingram, Tedeschi Trucks, The Black Keys, Robert Cray, Buddy Guy, Durand Jones,
+Nathaniel Rateliff, Otis Redding, Taj Mahal and Stevie Wonder — and almost nothing before
+1960. **The knowledge is inverted:** the 2010s revival is well covered, the source is missing.
+So the arc runs root → present and lands exactly where the listener already lives, which turns
+the last era into a payoff rather than a lesson.
+
+**Era trail** (28 tracks, strictly chronological; ordering is from known era, *not* Spotify
+release dates — those report reissue years):
+
+*Era 1 — The source, 1927–1937. One voice, one guitar, and the record of it.*
+1. Blind Willie Johnson — Dark Was the Night, Cold Was the Ground (1927) — a slide guitar and a
+   wordless moan; no lyrics at all, which is where every "the guitar answers the voice" trick
+   in this playlist begins
+2. Charley Patton — Pony Blues (1929) — the Delta's rhythmic foundation, percussive and shouted
+3. Mississippi John Hurt — Stack O' Lee Blues (1928) — gentle syncopated fingerpicking; **this
+   is the direct ancestor of the americana already in heavy rotation**
+4. Robert Johnson — Cross Road Blues (1936) — the myth, but also the tightest writing of the era
+
+*Era 2 — Electrified, 1944–1956. The Great Migration plugs in; Chicago replaces the porch.*
+5. Sister Rosetta Tharpe — Strange Things Happening Every Day (1944) — gospel with a distorted
+   electric guitar; rock and roll's actual first draft
+6. John Lee Hooker — Boogie Chillen' (1948) — one chord, one foot, hypnotic
+7. Muddy Waters — (I'm Your) Hoochie Coochie Man (1954) — the Chess template: Willie Dixon's
+   words, a stop-time riff, a band instead of a man
+8. Howlin' Wolf — Smokestack Lightnin' (1956) — the other pole; menace instead of swagger
+
+*Era 3 — Gospel becomes soul, 1954–1964. The church's music with worldly words.*
+9. Ray Charles — I've Got a Woman (1954) — **the literal invention of soul**: a gospel song
+   ("It Must Be Jesus") with the object of devotion swapped. It scandalized people
+10. The Staple Singers — Uncloudy Day (1959) — Pops Staples' tremolo guitar, the hinge between
+    Delta blues and the gospel family group
+11. Bobby "Blue" Bland — I Pity the Fool (1961) — the blues shouter learning to croon
+12. Sam Cooke — A Change Is Gonna Come (1964) — the ceiling of what the form could carry
+
+*Era 4 — Southern soul, 1965–1971. Stax, Muscle Shoals and the house-band era.*
+13. Otis Redding — I've Been Loving You Too Long (1965) — **known anchor**
+14. Aretha Franklin — Do Right Woman, Do Right Man (1967) — cut in Muscle Shoals with a white
+    country rhythm section, which is the fact that explains this entire playlist
+15. Etta James — I'd Rather Go Blind (1968) — same studio, opposite temperature
+16. Wilson Pickett — Hey Jude (1969) — a Beatles cover that matters because the unknown session
+    guitarist is **Duane Allman**; the solo here is why the Allman Brothers exist
+17. Al Green — Tired of Being Alone (1971) — Memphis soul at its most weightless
+
+*Era 5 — Roots, swamp and the message, 1968–1973. The river splits.*
+18. Taj Mahal — Statesboro Blues (1968) — **known anchor**, and the arrangement the Allmans copied
+19. The Band — The Weight (1968) — the moment this music becomes "americana"
+20. Tony Joe White — Polk Salad Annie (1969) — swamp rock; country and soul refusing to separate
+21. Bill Withers — Grandma's Hands (1971) — two minutes, almost no arrangement, complete
+22. Curtis Mayfield — Move on Up (1970) — soul turns political and orchestral
+23. Dr. John — Right Place Wrong Time (1973) — New Orleans' own tributary, second-line and voodoo
+
+*Era 6 — The revival, 1992–2015. Where the current library starts.*
+24. Junior Kimbrough — Sad Days, Lonely Nights (1992) — north Mississippi hill country, droning
+    and modal; **the missing link to The Black Keys**, who covered him
+25. Solomon Burke — Don't Give Up on Me (2002) — a 60s soul giant handed new songs by Costello,
+    Waits and Van Morrison; the revival's founding document
+26. Sharon Jones & the Dap-Kings — 100 Days, 100 Nights (2007) — Daptone rebuilding the Stax
+    house band from scratch, and the source of the Menahan/El Michels sides in *Wordless*
+27. Alabama Shakes — Hold On (2012)
+28. Leon Bridges — River (2015) — **known anchor**, and a deliberate close: it's a gospel song,
+    so the arc ends in the church it started in
+
+**Deliberate omissions:** Motown is almost entirely absent (Stevie Wonder aside, who's already a
+top artist). That's a choice, not a gap — Motown is a northern pop-soul tributary with its own
+logic, and mixing it in would blur the southern gospel-blues river this set is tracing. Detroit
+deserves its own chronology. Chuck Berry, Little Richard and the rock-and-roll branch are out
+for the same reason: that's where the river forks away from this playlist, not along it.
+
+**Filtering:** 20 of 28 new to the ledger; `--new-only` skipped Alabama Shakes, Bill Withers,
+Etta James, Sharon Jones and The Band as already-known. Three more (Otis Redding, Taj Mahal,
+Leon Bridges) are known anchors kept deliberately — Recipe 14 is education, not novelty, and a
+chronology with holes where the familiar artists go is a broken chronology.
+
+**Verification catch — the re-recording trap.** "Hoochie Coochie Man" first resolved to a 3:58
+Muddy Waters track off *King of the Electric Blues* (1977). Right artist, right title, wrong
+record: it's the 1977 remake, not the 1954 Chess single, and it would have put a disco-era
+re-cut in the middle of the Chicago era. Pinned to the 2:46 original off *The Best of Muddy
+Waters* instead. This is exactly the failure Recipe 14 warns about, and the reason release
+dates are a cross-check rather than a sort key. One accepted compromise: Curtis Mayfield's
+"Move on Up" exists on Spotify only as the 2:45 single edit — the 8:50 album version with the
+long percussion break is the better track and simply isn't there.
+
+**Tweaks:** If it should be shorter, Era 5 is the compressible one (Dr. John and Tony Joe White
+are the color, not the spine). The obvious follow-ups: the Motown chronology this one refuses
+to include; a **Recipe 18 family tree** off Muscle Shoals' Swampers (they play on tracks 14, 15
+and half the country records already in the library); or a **Recipe 11** covers-and-originals
+run, since this set is full of songs whose famous version isn't the first — Statesboro Blues,
+Cross Road Blues, I'd Rather Go Blind.
+
+**Cover:** the Recipe 8/14 morph composition — a river running from cold indigo mist into warm
+amber light, cold-to-warm left to right, the chronology as a single unbroken sweep. Seed 5148,
+third attempt: seeds 3312 and 7194 both painted a **wooden picture frame around the canvas**,
+a new generator artifact worth knowing about — "full bleed edge to edge," "image fills the
+entire square" and an explicit "no frame, no border, no picture frame" tail cleared it.
+
+---
+
+## 🤖 Far cry II — the harder lap
+**Link:** https://open.spotify.com/playlist/0YpYdBNJp1seOxoPG0y7zw
+**Built:** 2026-08-25 · **Recipe:** 19 — Far cry (second run) · **14 tracks · 1h25m**
+
+**Why these:** The first Far cry (2026-07-15) ended its notes by naming its own sequel — "push
+even further out (Carnatic vocal, Sardinian polyphony, harsh noise, gamelan) at the cost of
+thinner handholds." This is that run. Nothing from the first lap repeats: no city pop, no
+Ethio-jazz, no Tuareg, no Mongolian gallop, no Tuvan throat, no raga, no Qawwali, no Nordic,
+no Bulgarian choir, no fado. Every one of the traditions the first pass *declined* is in here.
+
+**The handhold discipline still holds** — "far" has to be defensible, so each pick names the
+one thing that lets this listener in:
+
+*Groove entry — unfamiliar places, familiar logic:*
+1. DJ Rashad — Let It Go · *Rollin'* (Chicago footwork) — **handhold:** chopped soul samples,
+   the same source material as the hip-hop half of the library, just at 160bpm
+2. DJ Lag — Ice Drop (Durban gqom) — **handhold:** a minimal drum loop doing all the work
+3. Men's chorus, South Bali — Kecak (Balinese monkey chant) — **handhold:** voice used as pure
+   interlocking rhythm; it's a cappella cadence with the melody removed
+
+*Intensity peak — where the handholds get thinnest:*
+4. Tanya Tagaq — Uja · *Animism* (Inuit throat singing) — **handhold:** breath as percussion,
+   and she comes at it with punk energy rather than preservation
+5. Deafheaven — Dream House · *Sunbather* (blackgaze) — **handhold:** this is an Explosions in
+   the Sky crescendo with screaming on top; the Wordless set proves the crescendo already lands
+6. sunn O))) — Big Church · *Monoliths and Dimensions* (drone metal) — **handhold:** a sustained
+   low note is what a pedal steel does in a swell, extended to nine minutes
+7. Albert Ayler — Ghosts: First Variation · *Spiritual Unity* (free jazz) — **handhold:** Ayler's
+   themes are hymns and marches; he plays a folk melody, *then* shreds it
+
+*Deep middle — solo instruments, no rhythm section:*
+8. Goro Yamaguchi — Moon Over the Desolate Castle (shakuhachi) — **handhold:** one breath
+   instrument stating a melody plainly, the Wordless test applied to another continent
+9. Kayhan Kalhor & Ali Akbar Moradi — Delight · *In the Mirror of the Sky* (Persian/Kurdish)
+   — **handhold:** the kamancheh is a bowed fiddle, played with a fiddler's attack
+10. Aruna Sairam — Tillana, Kalinga Nardhanam (Carnatic vocal) — **handhold:** improvisation
+    over a fixed rhythmic cycle is a jazz solo over changes
+
+*Ritual and polyphony — voices only:*
+11. Gong Belaluan — Kebyar Ding I (Bali, **1928 recording**) — **handhold:** cyclic interlock,
+    the same trance logic as a Menahan Street Band groove; the piece that named the style
+12. Tenores di Bitti — Ballate a ballu tundu (Sardinian polyphony) — **handhold:** four
+    unaccompanied male voices in close harmony = the gospel quartet under bluegrass
+13. Baka Forest People of Southeast Cameroon — Eden Yelli 8 — **handhold:** hocketing is
+    call-and-response
+
+*The landing:*
+14. Korean Folk Music Ensemble — P'ansori Shimch'ongga (10:04) — **the whole point of the
+    sequence.** Pansori is one singer and one drummer telling a long narrative story: a
+    daughter selling herself to buy her blind father's sight. It is a murder ballad in every
+    respect but language. The set travels as far as it can and lands exactly on this profile's
+    spine — storytelling — in a form that shares nothing else with it.
+
+**Filtering:** all 14 new to the ledger; `--new-only` skipped nothing, which is the correct
+outcome for this recipe — a Far cry run where picks are already known has failed.
+
+**Verification catches — two searches returned the wrong artist entirely,** the worst failure
+mode because both resolved to real, plausible tracks. Kayhan Kalhor's "I Was There" matched
+**Gregory Alan Isakov — Big Black Car**, because Isakov's album is titled *This Empty Northern
+Hemisphere* and the album field collided. Aruna Sairam's "Kalinga Nartana Thillana" matched a
+2026 pop single called "Mangala" by an artist named Arena Salina. Neither would have been
+caught by a URI-only check; both were caught by printing artist + album for every pick before
+building. For traditional and non-Latin repertoire, **always browse the artist's catalog
+directly** rather than trusting a title search.
+
+**Tweaks:** The 10-minute pansori and the two nine-minute walls (Deafheaven, sunn O)))) make
+this a sit-down listen, not background. A gentler edit swaps sunn O))) out and the 2:37 Baraka
+kecak in. Still further out if wanted: Merzbow or Keiji Haino (no honest handhold), Georgian
+Rustavi Choir polyphony, Sardinian launeddas, gagaku court music, Ghédalia Tazartès. The other
+split the first run suggested — "groove-forward far" vs "vocal/ritual far" — is still unbuilt
+and this set has enough of both to seed either.
+
+**Cover:** the first Far cry cover was a campfire dissolving into cold mountains; this escalates
+it — a warm ember ringed by a vast cold indigo-and-violet wilderness under a starfield, home
+shrunk to a point. Seed 8830, third attempt: seeds 4471 and 2617 both came back photoreal
+(landscapes usually take the impasto readily, but night scenes apparently pull toward
+photography). Heavy palette-knife weighting plus "painted not photographed" fixed it. A faint
+garbled signature scrawl appears in the bottom-right corner on every seed tried — small enough
+to ignore at thumbnail size, worth noting as a recurring generator artifact.
+
+---
+
+## 🤖 Flow Heavy — the lyrical rap dig
+**Link:** https://open.spotify.com/playlist/6HRytFzqZo4o7qYQUpqezb
+**Built:** 2026-08-16 · **Recipe:** 6 — Last.fm lateral ladder, steered on a technique axis, finished with Recipe 9 (energy arc) · **20 tracks**
+**Standing playlist — meant to be extended, not replaced.**
+
+**Why these:** The request named a *technique*, not a genre — flow-heavy lyrical rap. That
+distinction did most of the work. Similarity graphs answer "who sounds adjacent to Eminem,"
+and the honest answer is Obie Trice, Yelawolf, NF and Joyner Lucas — the label/proximity
+cluster, not the craft cluster. So the seeds were chosen for where they sit on the *flow*
+axis rather than where they sit in the user's play counts: Eminem and Kendrick and Outkast
+for the anchor, but also **Black Thought, Blackalicious and Freddie Gibbs**, and then a
+second pass seeded on **Rakim, Pharoahe Monch, Elzhi and Aesop Rock** to open the
+technique lineage properly. That second pass is what surfaced Big Daddy Kane, Kool G Rap,
+Big L, Big Pun, Jeru, Organized Konfusion and Freestyle Fellowship — none of which the
+first-pass seeds reached.
+
+**Why the hip-hop side of the library was ready for this.** Outkast (523 plays), Eminem
+(316), Kanye (306), Kendrick (274), Childish Gambino (945 all-time) are all long-term
+anchors, but the two previous rap playlists — *Lateral hip-hop* (Jun 2026) and *Worldwide
+Bars* — spent the obvious modern lyrical lane: Roots, Common, Black Star, Gibbs, JID,
+Denzel Curry, Vince Staples, Smino, Little Simz. Nothing from either was reused. What was
+left untouched was the whole **foundation** of technical rapping, which is where most of
+this playlist lives.
+
+**Structure — four movements (Recipe 9 arc):**
+
+*Warm-up — jazzy, head-nod, low stakes:*
+1. The Pharcyde — Runnin'
+2. Souls of Mischief — 93 'til Infinity
+3. Eric B. & Rakim — Follow the Leader — the source text; internal rhyme starts here
+4. Freestyle Fellowship — Cornbread — jazz-hop flow acrobatics (tags: `Jazz Hop`, `underground hip-hop`)
+
+*Build — New York technique:*
+5. Big Daddy Kane — Ain't No Half-Steppin' — breath control as the whole point
+6. Gang Starr — Above the Clouds
+7. Nas — N.Y. State of Mind — **anchor** (already known)
+8. Jeru The Damaja — D. Original
+9. Big L — Ebonics — pure wordplay
+10. Big Pun — Twinz (Deep Cover 98) — the multisyllabic peak of the form
+
+*Peak:*
+11. Pharoahe Monch — Simon Says
+12. Busta Rhymes — Gimme Some More — cadence with almost no melody left
+13. Big K.R.I.T. — Mt. Olympus — the southern line back to Outkast
+14. JAY-Z — Renegade — **anchor** (the Eminem verse)
+15. Kendrick Lamar — Rigamortus — **anchor**; a flow exercise over a jazz loop
+
+*Landing — modern lyricism, soul-forward:*
+16. Lupe Fiasco — Mural — **anchor**; nine minutes, no hook, no chorus
+17. Elzhi — Detroit State of Mind — deliberately answers #7
+18. Outkast — Aquemini — **anchor**
+19. Rapsody — Power (feat. Kendrick Lamar)
+20. Oddisee — That's Love — lands on the soul/Daptone side of the library
+
+**Verification caught a real one.** `search-verify` returned a URI for Kool G Rap & DJ
+Polo's "Men at Work," but `verify_detail` showed it had loose-fallen back to "Fast Life
+(with Nas)" — a different song, and one that would have double-booked Nas. The classic
+Kool G Rap catalog is patchy on Spotify (the *Wanted: Dead or Alive* era mostly isn't
+there, and what is comes via re-release comps). Replaced with **Jeru The Damaja — D.
+Original**, same Premier-produced lane. Jeru's "Come Clean" was also rejected: the only
+version on *The Sun Rises In The East* is tagged "E New Y Radio." Lesson worth keeping:
+on 90s rap catalog, `search-verify` alone is not enough — detail-check every pick.
+
+**16 of 20 new to the ledger.** `--new-only` skipped Kendrick, Lupe, Nas and Outkast,
+which is correct — those four are the anchors, deliberately placed so the set has home
+ground.
+
+**How to extend it (this is a standing playlist).** The technique cluster is far from
+spent. Next in line: Organized Konfusion "Stray Bullet" (verified, held back only because
+Pharoahe already appears), MF DOOM/Madvillain, Ras Kass, Canibus, Masta Ace, Blu & Exile,
+Skyzoo, Mick Jenkins, Saba, Isaiah Rashad, Joey Bada$$, Cordae, Danny Brown, Talib Kweli,
+Mos Def, GZA, Roots Manuva, CunninLynguists, Brother Ali. The two obvious *sub*-angles if
+this wants to split later: a pure speed/cadence set (Twista, Bone Thugs, Tech N9ne, Busta)
+and a pure density/vocabulary set (DOOM, Aesop Rock, billy woods, Open Mike Eagle) —
+they're different skills wearing the same label.
+
+**Cover:** a night city avenue receding outward toward a bright glowing horizon, fire
+escapes and steam through streetlight — the discovery-ladder composition (a path winding
+outward from a warm center); brass gold against concrete grey and blue shadow, seed 9102.
+Off-brand in the same way the Recipe 33 cover was: architecture pulls the generator
+photoreal no matter how hard the impasto line is weighted. Two attempts, second kept for
+being legible at thumbnail size.
+
 ## 🤖 Wordless — the voice removed
 **Link:** https://open.spotify.com/playlist/0KO8cLKGHu5Ff9YQUGrEhQ
-**Built:** 2026-08-15 · **Recipe:** 33 — Wordless (first run of the recipe) · **15 tracks**
+**Built:** 2026-08-15 · **Expanded:** 2026-08-24 · **Recipe:** 33 — Wordless (first run of the
+recipe) · **38 tracks · 3h08m**
 
 **Why these:** Recipe 33 is a one-axis experiment, not a reach. The profile is overwhelmingly
 lyric-forward — narrative songwriting is the spine of nearly everything in heavy rotation —
@@ -77,6 +758,70 @@ one-axis logic pointed the other way.
 **Cover:** an empty lit theatre stage, no performer — the voice-removed composition. Note the
 style drifted: four generations all came back photoreal rather than impasto, so this one is
 off-brand for the painterly system. Worth a retry with a different seed. Seed 5507.
+
+### Expansion — 2026-08-24 (15 → 38 tracks)
+
+Asked for "bigger and bolder," so this was **rebuilt as one arc rather than appended to** —
+the original 15 all stayed, but the running order was replaced whole (same playlist, same
+link, same cover) because the old set already ended at its far edge and anything bolder
+tacked on after the ambient close would have landed after the exit music.
+
+**What "bolder" meant in practice.** The first run was deliberately conservative: it stayed
+close to the shelf and capped the reach. Three things changed.
+
+1. **Solo guitar became its own movement.** John Fahey, Leo Kottke, Marisa Anderson and Bill
+   Frisell all play alone — the format where a missing voice is loudest, and where the
+   "phrases like singing" test is hardest to fake.
+2. **A new lane: desert and score.** Calexico → Morricone's "Man with a Harmonica" → Nick Cave
+   & Warren Ellis's "Song for Bob" → Dirty Three. This is the strongest fit in the whole set
+   and the first run missed it entirely: Morricone's harmonica is written as a *speaking
+   character*, and Warren Ellis's violin does narrative work that no ambient pad can.
+3. **The spiritual-jazz call was reversed.** The original notes skipped Alice Coltrane, Pharoah
+   Sanders and Mogwai because they were "already in the ledger from earlier runs." That's a
+   discovery-log fact, not a musical one — the ledger is for filtering *new* candidates, not
+   for vetoing the right track. Journey in Satchidananda belongs here.
+
+**New sequence (23 added, existing 15 marked ·):**
+
+*String band (1–8):* · Nickel Creek · Tony Rice · **Doc Watson — Black Mountain Rag** (1:32,
+the source text) · Punch Brothers · Béla Fleck · Jerry Douglas · **Billy Strings — Guitar
+Peace** · **Julian Lage — Boo's Blues**
+
+*Solo & slide guitar (9–14):* **John Fahey — Poor Boy Long Ways From Home** · **Leo Kottke —
+Vaseline Machine Gun** · **Marisa Anderson — Cloud Corner** · William Tyler · Ry Cooder ·
+**Bill Frisell — Throughout**
+
+*Desert & score, the new lane (15–18):* **Calexico — Minas de Cobre** · **Ennio Morricone —
+Man with a Harmonica** · **Nick Cave & Warren Ellis — Song for Bob** · **Dirty Three — Sue's
+Last Ride**
+
+*The pivot (19):* **Allman Brothers — In Memory of Elizabeth Reed** (Fillmore, 13:07) — the
+point where the set stops being polite.
+
+*Instrumental soul & funk (20–25):* Booker T. · **The Meters — Cissy Strut** · **Budos Band —
+Chicago Falcon** · Menahan Street Band · El Michels Affair · **Khruangbin — August 10**
+
+*Jazz that sings, pushed further out (26–33):* **Herbie Hancock — Cantaloupe Island** ·
+**Ahmad Jamal — Poinciana** (Pershing '58) · Yusef Lateef · **Mulatu Astatke — Yèkèrmo Sèw** ·
+**Alice Coltrane — Journey in Satchidananda** · **Pharoah Sanders — Astral Traveling** ·
+**Ali Farka Touré & Toumani Diabaté — Debe** · **Danish String Quartet — Æ Rømeser**
+
+*The far end (34–38):* Keith Jarrett · Explosions in the Sky · **Mogwai — Auto Rock** ·
+Nils Frahm · Jóhann Jóhannsson — ambient still capped at 2, still last.
+
+**Filtering:** 18 of 23 new to the ledger; `--new-only` skipped Bill Frisell, Billy Strings,
+Khruangbin, Mulatu Astatke and The Budos Band as already-known.
+
+**Verification catches (the wrong-master trap, twice).** Both resolved to a real track that
+was the wrong recording: Kottke's "Vaseline Machine Gun" came back off a 1997 compilation
+(pinned to the *6- and 12-String Guitar* original instead), and "Poinciana" returned a 4:33
+Ahmad Jamal studio take rather than the 8:08 *At the Pershing* live version that is the entire
+reason the song is famous. `search_verify` alone would have accepted both. No karaoke or
+instrumental-version masters got through.
+
+**Still queued:** Colin Stetson, Tortoise, Sun Ra, Hailu Mergia, Väsen, Godspeed. Description
+updated; cover unchanged (still the off-brand photoreal stage — the retry is still owed).
+
 
 ---
 
