@@ -12,7 +12,7 @@ the structure, and anything to tweak.
 
 ## 🤖 Nothing Original — Athenry to the Dub Side
 **Link:** https://open.spotify.com/playlist/1F2CMnAgibJlHLX6PDpWbw
-**Built:** 2026-09-29 · **Recipe:** 8 — Multi-node morph, with a covers-only constraint · **30 tracks** (extended from 24 the same day)
+**Built:** 2026-09-29 · **Recipe:** 8 — Multi-node morph, with a covers-only constraint · **32 tracks** (extended from 24 the same day)
 
 **The brief:** a four-node morph where **every track is a cover**: Dropkick Murphys' "Fields
 of Athenry" → Sturgill Simpson's "In Bloom" (his Nirvana cover) → a great rap cover → a
@@ -22,26 +22,27 @@ to be a cover. The segues also get a second layer: most transitions are a genre 
 over into another genre's songbook.
 
 **Structure (the trail):**
-- **Athenry → In Bloom (1–10), Irish pub to grunge-country.** Dropkick Murphys → The Pogues'
+- **Athenry → In Bloom (1–11), Irish pub to grunge-country.** Dropkick Murphys → The Pogues'
   "Dirty Old Town" (Ewan MacColl) → the Pogues again on Eric Bogle's "And the Band Played
   Waltzing Matilda" → Social Distortion's "Ring of Fire" (punks playing Cash)
-  → Charley Crockett's "Jamestown Ferry" (Tanya Tucker) → Stapleton's "Tennessee Whiskey"
+  → Charley Crockett's "Jamestown Ferry" (Tanya Tucker) → Old Crow Medicine Show's live "Visions
+  of Johanna" (from their full-album *Blonde on Blonde* tribute) → Stapleton's "Tennessee Whiskey"
   → Molly Tuttle's "She's a Rainbow" (the Rolling Stones, done bluegrass) → Punch Brothers' "Kid A" (bluegrass playing Radiohead) → Johnny Cash's "Rusty Cage"
   (Cash playing Soundgarden) → **Sturgill, "In Bloom."** The Cash cover lands right before
   Sturgill because it makes exactly the same move: a country singer taking a Seattle grunge
   song.
-- **In Bloom → Walk This Way (11–19), rock to soul to rap.** Hendrix's "All Along the
+- **In Bloom → Walk This Way (12–20), rock to soul to rap.** Hendrix's "All Along the
   Watchtower" (Dylan) → Otis Redding's "Satisfaction" (the Stones, played as soul) → Joe Cocker's "With a Little Help" (Beatles) → Aretha's "Respect"
   (Otis again, now the one being covered) → Ike & Tina's "Proud Mary" (CCR) → Al Green's "How Can You Mend a Broken Heart" (Bee Gees) → Gnarls Barkley's "Gone
   Daddy Gone" (Violent Femmes, with Willie Dixon folded in) → **Run-DMC's "Walk This Way,"**
   the rap node. It's the most famous rap cover there is, and a rock song, so it's also a
   hinge. Snoop's "Lodi Dodi" (Slick Rick) follows as rap covering rap.
-- **Rap → Dub Side (20–30), rap to reggae to dub.** The Fugees are the bridge: "Killing Me
+- **Rap → Dub Side (21–32), rap to reggae to dub.** The Fugees are the bridge: "Killing Me
   Softly," then their Bob Marley cover "No Woman, No Cry." Then Desmond Dekker singing Jimmy
   Cliff's "You Can Get It," Jimmy Cliff singing Johnny Nash's "I Can See Clearly Now" (two
   men covering each other's circle), Ken Boothe's "Everything I Own" (Bread, turned into a UK #1
   lovers-rock record), Toots doing **"Country Roads"** (a callback to the
-  country stretch), The Specials' "A Message to You Rudy" (Dandy Livingstone; 2 Tone ska), UB40's "Red Red Wine" (Neil Diamond), and Sublime's "Scarlet Begonias"
+  country stretch), Peter Tosh's "Johnny B. Goode" (Chuck Berry), The Specials' "A Message to You Rudy" (Dandy Livingstone; 2 Tone ska), UB40's "Red Red Wine" (Neil Diamond), and Sublime's "Scarlet Begonias"
   (Grateful Dead). The last two are Easy Star All-Stars: "Karma Police" from *Radiodread*,
   a deliberate echo of the Punch Brothers' Radiohead cover in segment 1, and then **"Money"**
   from *Dub Side of the Moon* to close.
@@ -55,8 +56,9 @@ You." Four verified picks were held back: Cash's "Hurt" (Cash already has a seat
 more Dub Side tracks ("Speak to Me / Breathe," "Time," "Eclipse"). `--new-only` skipped
 Crockett, Sturgill and Easy Star as already known and logged 20. **Extension:** six more
 covers, two per segment, all verified to the right recordings. Molly Tuttle and Otis Redding
-were skipped as already known, and 4 more were logged. Held in reserve: Peter Tosh's "Johnny
-B. Goode" and Old Crow Medicine Show's live "Visions of Johanna."
+were skipped as already known, and 4 more were logged. The two reserves, Old Crow's "Visions
+of Johanna" and Peter Tosh's "Johnny B. Goode," were then added too (32 total). Old Crow was
+skipped as already known.
 
 **Possible tweaks:** swap "Money" for "Eclipse" to end on the album's actual finale.
 "Hurt" can take Rusty Cage's slot for a darker lead-in to Sturgill.
