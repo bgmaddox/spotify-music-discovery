@@ -10,6 +10,60 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 Nothing Original — Athenry to the Dub Side
+**Link:** https://open.spotify.com/playlist/1F2CMnAgibJlHLX6PDpWbw
+**Built:** 2026-09-29 · **Recipe:** 8 — Multi-node morph, with a covers-only constraint · **24 tracks**
+
+**The brief:** a four-node morph where **every track is a cover**: Dropkick Murphys' "Fields
+of Athenry" → Sturgill Simpson's "In Bloom" (his Nirvana cover) → a great rap cover → a
+track from Easy Star All-Stars' *Dub Side of the Moon*. The covers-only rule changes how the
+chain is built. Each stepping stone has to be close to its neighbours in sound, and also has
+to be a cover. The segues also get a second layer: most transitions are a genre crossing
+over into another genre's songbook.
+
+**Structure (the trail):**
+- **Athenry → In Bloom (1–8), Irish pub to grunge-country.** Dropkick Murphys → The Pogues'
+  "Dirty Old Town" (Ewan MacColl) → Social Distortion's "Ring of Fire" (punks playing Cash)
+  → Charley Crockett's "Jamestown Ferry" (Tanya Tucker) → Stapleton's "Tennessee Whiskey"
+  → Punch Brothers' "Kid A" (bluegrass playing Radiohead) → Johnny Cash's "Rusty Cage"
+  (Cash playing Soundgarden) → **Sturgill, "In Bloom."** The Cash cover lands right before
+  Sturgill because it makes exactly the same move: a country singer taking a Seattle grunge
+  song.
+- **In Bloom → Walk This Way (9–15), rock to soul to rap.** Hendrix's "All Along the
+  Watchtower" (Dylan) → Joe Cocker's "With a Little Help" (Beatles) → Aretha's "Respect"
+  (Otis) → Al Green's "How Can You Mend a Broken Heart" (Bee Gees) → Gnarls Barkley's "Gone
+  Daddy Gone" (Violent Femmes, with Willie Dixon folded in) → **Run-DMC's "Walk This Way,"**
+  the rap node. It's the most famous rap cover there is, and a rock song, so it's also a
+  hinge. Snoop's "Lodi Dodi" (Slick Rick) follows as rap covering rap.
+- **Rap → Dub Side (16–24), rap to reggae to dub.** The Fugees are the bridge: "Killing Me
+  Softly," then their Bob Marley cover "No Woman, No Cry." Then Desmond Dekker singing Jimmy
+  Cliff's "You Can Get It," Jimmy Cliff singing Johnny Nash's "I Can See Clearly Now" (two
+  men covering each other's circle), Toots doing **"Country Roads"** (a callback to the
+  country stretch), UB40's "Red Red Wine" (Neil Diamond), and Sublime's "Scarlet Begonias"
+  (Grateful Dead). The last two are Easy Star All-Stars: "Karma Police" from *Radiodread*,
+  a deliberate echo of the Punch Brothers' Radiohead cover in segment 1, and then **"Money"**
+  from *Dub Side of the Moon* to close.
+
+**Verify notes:** all 28 candidates resolved to the intended recording, with zero misses. That
+makes sense, since these are mostly famous studio covers on their original albums. Two
+matches came from compilations, not the original albums: Aretha's "Respect" (*Atlantic
+60th*) and Toots' "Country Roads" (a *Millennium Collection*). The recordings are the right
+ones. Gnarls Barkley's track is the St. Elsewhere medley with "I Just Want to Make Love to
+You." Four verified picks were held back: Cash's "Hurt" (Cash already has a seat) and three
+more Dub Side tracks ("Speak to Me / Breathe," "Time," "Eclipse"). `--new-only` skipped
+Crockett, Sturgill and Easy Star as already known and logged 20.
+
+**Possible tweaks:** it's 24 tracks, not the ~30 the recipe suggests for four nodes; each
+segment could take two more. Swap "Money" for "Eclipse" to end on the album's actual finale.
+"Hurt" can take Rusty Cage's slot for a darker lead-in to Sturgill.
+
+**Cover:** a moonlit, rain-wet harbour town, lamps reflected in the water. The prompt asked
+for a left-to-right panorama (Recipe 8's rule) from an Irish harbour to a Jamaican beach, and
+the generator gave one scene instead. It still works: the "Dirty Old Town" start sits under
+the Dub Side moon. It drifted photoreal, as usual. Seed 5150; watermark cropped.
+
+---
+
 ## 🤖 A Long Way to the Top — Bagpipes Go Everywhere
 **Link:** https://open.spotify.com/playlist/3ghk4pepvMYuNcrnR1nyN3
 **Built:** 2026-09-29 · **Recipe:** 30 — Instrument portrait (second run; the first was the horn) · **18 tracks**
