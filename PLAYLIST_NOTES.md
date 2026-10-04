@@ -10,6 +10,64 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 Haunted House Chores
+**Link:** https://open.spotify.com/playlist/5qsLBl7lT2oQrcDIqdxeUb
+**Built:** 2026-10-04 · **Recipe:** 13 — Occasion + 16 — Thematic thread + 9 — Energy arc · **33 tracks · 1920s→2025**
+
+**The brief:** a family-friendly Halloween playlist to play around the house while everyone
+does chores. That means three filters: songs about Halloween, nothing truly scary or
+lyrically rough, and music that works in the background.
+
+**Why these recipes.** It's an occasion (13), but the subject (ghosts, witches, monsters,
+skeletons) holds it together the way Recipe 16 asks for, so every track has to *audibly*
+be Halloween. That rules out "spooky-sounding" songs that aren't about anything spooky.
+Recipe 9 does the sequencing so the energy rises and falls instead of staying flat.
+
+**Taste rationale.** Spotify's editorial Halloween sets are dead to this app, so this is
+bent through the library. **Stevie's "Superstition," Satchmo, and Hugh Laurie's "St James
+Infirmary"** (played three times in a row in the latest dump) are owned anchors. Johnny Cash
+and CCR stand in for the Americana cluster, and the hip-hop cluster gets the only two
+kid-safe Halloween rap records: Fresh Prince's "A Nightmare on My Street" and Run-DMC's
+"Ghostbusters." **KPop Demon Hunters** is the kid bridge: the Saja Boys *are* demons, so
+"Your Idol" is a legitimate Halloween song, and "Golden" was already a household favorite.
+
+**Structure.**
+- **Lamplighting (1–9):** Addams Family theme → Louis Armstrong's "Skeleton in the Closet"
+  → Dusty's "Spooky" → "Love Potion No. 9" → Screamin' Jay → "Witch Doctor" → "Purple
+  People Eater" → "Haunted House" → Belafonte's "Zombie Jamboree." Novelty and lounge,
+  low key.
+- **Grown-up stretch (10–18):** "Superstition," "Bad Moon Rising," "Season of the Witch,"
+  "Ghost Riders in the Sky," "Werewolves of London," the Cramps' "Goo Goo Muck" (the
+  *Wednesday* dance), "Somebody's Watching Me," then the two rap tracks.
+- **Kid zone (19–24):** Haunted Mansion's "Grim Grinning Ghosts," "This Is Halloween,"
+  Hocus Pocus 2's "The Witches Are Back," "We Don't Talk About Bruno," "Your Idol," "Golden."
+- **Party peak (25–30):** "Spooky Scary Skeletons" → "Dead Man's Party" → "Ghostbusters" →
+  "Thriller" → "Time Warp" → "Monster Mash."
+- **Lights out (31–33):** "In the Hall of the Mountain King" → "Danse Macabre" → "St James
+  Infirmary."
+
+**Verification.** 34 candidates; all resolved, but four matched the wrong version. Bette
+Midler's Hocus Pocus "I Put a Spell on You" isn't on Spotify (licensing filtered it, and
+only karaoke versions came back), so Hocus Pocus 2's "The Witches Are Back" took its place.
+"Spooky Scary Skeletons" resolved to the Undead Tombstone Remix, which is the viral version
+kids actually know, so it was kept. Nina Simone's "Spell" was cut as the third version of
+the same song. The `--new-only` flag skipped 4 known artists; 29 records were logged.
+
+**Lyric check.** "Werewolves of London" ("mutilated late last night") and "St James
+Infirmary" (a lost love) are the two edgiest picks. Both are standard Halloween fare, but
+they're the first to cut for very young ears.
+
+**Cover:** not set. Seed 1031 came back photoreal and gloomy, drew two moons and carried
+the Pollinations watermark, so it was rejected. The retry (seed 2025: three friendly
+jack-o'-lanterns on porch steps, pumpkin orange / plum / candle gold) got a 402, the same
+block that left the bagpipe cover unset.
+
+**Tweaks:** add "Ghost Town" by the Specials, Dr. John's "I Walk on Gilded Splinters," or
+the John Carpenter *Halloween* theme for an adults-only evening edit. Or add the rest of the
+KPop Demon Hunters soundtrack ("Takedown," "Soda Pop") for a kid-heavier version.
+
+---
+
 ## 🤖 Nothing Original — Athenry to the Dub Side
 **Link:** https://open.spotify.com/playlist/1F2CMnAgibJlHLX6PDpWbw
 **Built:** 2026-09-29 · **Recipe:** 8 — Multi-node morph, with a covers-only constraint · **32 tracks** (extended from 24 the same day)
