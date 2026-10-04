@@ -12,7 +12,7 @@ the structure, and anything to tweak.
 
 ## 🤖 Haunted House Chores
 **Link:** https://open.spotify.com/playlist/5qsLBl7lT2oQrcDIqdxeUb
-**Built:** 2026-10-04 · **Recipe:** 13 — Occasion + 16 — Thematic thread + 9 — Energy arc · **33 tracks · 1920s→2025**
+**Built:** 2026-10-04 · **Recipe:** 13 — Occasion + 16 — Thematic thread + 9 — Energy arc · **37 tracks · 1700s→2025** (revised spookier same day)
 
 **The brief:** a family-friendly Halloween playlist to play around the house while everyone
 does chores. That means three filters: songs about Halloween, nothing truly scary or
@@ -31,29 +31,42 @@ kid-safe Halloween rap records: Fresh Prince's "A Nightmare on My Street" and Ru
 "Ghostbusters." **KPop Demon Hunters** is the kid bridge: the Saja Boys *are* demons, so
 "Your Idol" is a legitimate Halloween song, and "Golden" was already a household favorite.
 
+**Spookier revision (same day).** The first cut leaned on novelty: "Purple People Eater,"
+"Witch Doctor," "Love Potion No. 9," "Haunted House," "Zombie Jamboree," "Bruno," "Golden,"
+Run-DMC's duplicate "Ghostbusters," and Grieg all came out. The replacements are eerie but
+still kid-safe: atmosphere (theremin, pipe organ, film scores) instead of gore. Edited in
+place, so the link didn't change.
+
 **Structure.**
-- **Lamplighting (1–9):** Addams Family theme → Louis Armstrong's "Skeleton in the Closet"
-  → Dusty's "Spooky" → "Love Potion No. 9" → Screamin' Jay → "Witch Doctor" → "Purple
-  People Eater" → "Haunted House" → Belafonte's "Zombie Jamboree." Novelty and lounge,
-  low key.
-- **Grown-up stretch (10–18):** "Superstition," "Bad Moon Rising," "Season of the Witch,"
-  "Ghost Riders in the Sky," "Werewolves of London," the Cramps' "Goo Goo Muck" (the
-  *Wednesday* dance), "Somebody's Watching Me," then the two rap tracks.
-- **Kid zone (19–24):** Haunted Mansion's "Grim Grinning Ghosts," "This Is Halloween,"
-  Hocus Pocus 2's "The Witches Are Back," "We Don't Talk About Bruno," "Your Idol," "Golden."
-- **Party peak (25–30):** "Spooky Scary Skeletons" → "Dead Man's Party" → "Ghostbusters" →
-  "Thriller" → "Time Warp" → "Monster Mash."
-- **Lights out (31–33):** "In the Hall of the Mountain King" → "Danse Macabre" → "St James
-  Infirmary."
+- **Dusk (1–3):** the Twilight Zone theme → Herrmann's theremin from *The Day the Earth
+  Stood Still* → Bach's Toccata and Fugue in D minor, the haunted-house organ.
+- **Lamplighting (4–8):** Addams Family theme → Satchmo's skeletons → Screamin' Jay → "Spooky"
+  → Hugh Laurie's "St James Infirmary."
+- **The old weird (9–15):** Ralph Stanley's a cappella "O Death" → the Handsome Family's "Far
+  From Any Road" → "Ghost Riders in the Sky" → "Season of the Witch" → Kate Bush's
+  "Wuthering Heights" (sung by a ghost at the window) → "People Are Strange" → Tom Waits'
+  "What's He Building?", the creepiest track here, with no bad words, just a neighbour you
+  start to wonder about.
+- **Grown-up groove (16–22):** "Paint It, Black," "Superstition," "Bad Moon Rising,"
+  "Werewolves of London," "Goo Goo Muck," "Somebody's Watching Me," "A Nightmare on My
+  Street."
+- **Kid zone (23–29):** John Carpenter's *Halloween* theme as the pivot → "Grim Grinning
+  Ghosts" → *Beetlejuice* main titles → "This Is Halloween" → "The Witches Are Back" → "Your
+  Idol" → "Spooky Scary Skeletons."
+- **Party peak (30–34):** "Dead Man's Party" → "Ghostbusters" → "Thriller" → "Time Warp" →
+  "Monster Mash."
+- **Lights out (35–37):** "Night on Bald Mountain" (the *Fantasia* nightmare) → "Danse
+  Macabre" → the *Exorcist* bells from "Tubular Bells," ending cold.
 
 **Verification.** 34 candidates; all resolved, but four matched the wrong version. Bette
 Midler's Hocus Pocus "I Put a Spell on You" isn't on Spotify (licensing filtered it, and
 only karaoke versions came back), so Hocus Pocus 2's "The Witches Are Back" took its place.
 "Spooky Scary Skeletons" resolved to the Undead Tombstone Remix, which is the viral version
 kids actually know, so it was kept. Nina Simone's "Spell" was cut as the third version of
-the same song. The `--new-only` flag skipped 4 known artists; 29 records were logged.
+the same song. The `--new-only` flag skipped 4 known artists; 29 records were logged, plus 12 from the revision.
 
-**Lyric check.** "Werewolves of London" ("mutilated late last night") and "St James
+**Lyric check.** "What's He Building?" is the scariest *feeling* track for small kids,
+though it has no bad words. "Werewolves of London" ("mutilated late last night") and "St James
 Infirmary" (a lost love) are the two edgiest picks. Both are standard Halloween fare, but
 they're the first to cut for very young ears.
 
@@ -62,8 +75,9 @@ the Pollinations watermark, so it was rejected. The retry (seed 2025: three frie
 jack-o'-lanterns on porch steps, pumpkin orange / plum / candle gold) got a 402, the same
 block that left the bagpipe cover unset.
 
-**Tweaks:** add "Ghost Town" by the Specials, Dr. John's "I Walk on Gilded Splinters," or
-the John Carpenter *Halloween* theme for an adults-only evening edit. Or add the rest of the
+**Tweaks:** for an even darker evening edit, add Dr. John's "I Walk on Gilded Splinters,"
+Bauhaus's "Bela Lugosi's Dead," or Siouxsie's "Spellbound." The novelty tracks cut in the
+revision are a ready-made lighter daytime version. Or add the rest of the
 KPop Demon Hunters soundtrack ("Takedown," "Soda Pop") for a kid-heavier version.
 
 ---
