@@ -349,7 +349,7 @@
   <div id="statsPanel"></div>
 
   <footer id="foot">
-    Built from <code>RECIPES.md</code> + <code>PLAYLIST_NOTES.md</code> + the taste dump · 35 recipes · 30 playlists · stats · self-contained, no network needed.
+    Built from <code>RECIPES.md</code> + <code>PLAYLIST_NOTES.md</code> + the taste dump · 36 recipes · 44 playlists · stats · self-contained, no network needed.
   </footer>
 </div>
 
@@ -935,6 +935,14 @@ const RECIPES = [
 // inferred, not captured live. `cat` reuses the recipe filter taxonomy so the chips work
 // on both tabs.
 const PLAYLISTS = [
+  {name:"🤖 Paris, du matin au soir", url:"https://open.spotify.com/playlist/5q52DPpAWt16SUcLQcvTui",
+   date:"2026-10-12", recipe:"13 — Occasion + 9 — Energy arc + 17 — Sound of a place + 34 — Other tongues", tag:"Occasion",
+   tracks:60, cat:["ordered"], accent:"#b5617a", reconstructed:false,
+   why:`A trip soundtrack for Paris: long enough for the flight (3h54m) and easy enough to play on a hotel speaker for two. The brief was "some French, not all French," so this isn't the banlieue rap set from August (that one argued against the postcard). It's the <i>other</i> Paris, the one you hear walking around. It runs as <b>a single day</b> so it works start to finish on a plane. The bridges to this library are <b>Daft Punk, Justice, Stardust, Phoenix and MC Solaar</b> (all already played here), <b>Miles Davis</b> recording in Paris, and Taylor Swift's "Paris" for the speaker.`,
+   structure:`<b>Paris wakes:</b> Jacques Dutronc's "Il est cinq heures, Paris s'éveille," Bechet's "Si tu vois ma mère" (the <i>Midnight in Paris</i> opener), Hardy, Django's "Minor Swing," Paris Combo, Josephine Baker. <b>Walking the city:</b> Joe Dassin's "Champs-Élysées," Gainsbourg's metro-ticket-puncher song, Ratatouille's "Le Festin," Amélie, France Gall, Zaz, Manu Chao, Amadou &amp; Mariam, then the modern stretch: Phoenix, Polo &amp; Pan, L'Impératrice, Christine and the Queens, Clara Luciani, Stromae, Indila, and Tellier's long "La ritournelle." <b>Golden hour:</b> Ella and Sinatra's Paris standards, Piaf, Aznavour's Montmartre "La bohème," Montand, Brel, Gainsbourg &amp; Bardot, Trenet, Legrand, Django &amp; Grappelli's "Nuages," Dexter Gordon's <i>Our Man in Paris</i>, Gotan Project, ending on "Non, je ne regrette rien." <b>Night out:</b> Juliette Armanet's disco, St Germain, Caravan Palace's electro-swing, then French touch: "Digital Love," "Music Sounds Better With You," Cassius, Justice, Breakbot. <b>Back at the hotel:</b> Air, Miles Davis's <i>Ascenseur pour l'échafaud</i>, Satie, Debussy and Tiersen's "Comptine" to close.`,
+   tweaks:`All 63 candidates resolved. Two drifted and were fixed: Kenny Clarke's "Paris" came back as a 1960 Miles/Coltrane Olympia bootleg (cut), and St Germain's "Rose Rouge" came back as a 10-minute remix (swapped for the original). Madeleine Peyroux's "La vie en rose" was cut so the song appears only once, as Piaf's. Nothing is flagged explicit. Possible tweaks: more modern French pop (Pomme, Feu! Chatterton) if the speaker sessions want it, or trimming the golden-hour chanson block if it runs long.`,
+   cover:`a row of zinc mansard rooftops and chimney pots, with the sky moving from pink dawn to violet dusk (the energy-arc rule). The landmark nouns were left out on purpose, so no Eiffel Tower. Seed 2611, watermark cropped.`},
+
   {name:"🤖 Haunted House Chores", url:"https://open.spotify.com/playlist/5qsLBl7lT2oQrcDIqdxeUb",
    date:"2026-10-04", recipe:"13 — Occasion + 16 — Thematic thread + 9 — Energy arc", tag:"Occasion",
    tracks:37, cat:["ordered"], accent:"#d9661f", reconstructed:false,

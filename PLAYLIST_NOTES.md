@@ -10,6 +10,63 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 Paris, du matin au soir
+**Link:** https://open.spotify.com/playlist/5q52DPpAWt16SUcLQcvTui
+**Built:** 2026-10-12 · **Recipe:** 13 — Occasion + 9 — Energy arc + 17 — Sound of a place + 34 — Other tongues · **60 tracks · 3h54m · 1930s→2020s**
+
+**The brief:** a Paris playlist for the upcoming trip. It has to cover long hours on the plane
+plus hotel time, and it'll play on a speaker for two, not just in headphones. Some French is
+required, but it doesn't all have to be French.
+
+**Why these recipes.** It's an occasion (13), so it has to work as background for two
+listeners, and nothing is flagged explicit. A plane means a long listen, so Recipe 9 shapes
+it as **one day in Paris** that runs start to finish. Recipe 17 keeps it tied to the city:
+Paris songs, Paris artists, records made in Paris. Recipe 34 supplies the chanson core, but
+it's used as a thread, not the whole set. This is deliberately *not* the August banlieue
+rap set (*De l'autre côté du périph*), which argued against the postcard. This one is the
+city you hear walking around it.
+
+**Taste rationale.** Bridges into the library: **Daft Punk, Justice, Stardust, Phoenix, MC
+Solaar** (all already played), **Miles Davis**' *Ascenseur pour l'échafaud* score
+(recorded in Paris in 1957), **Dexter Gordon's *Our Man in Paris***, and Taylor Swift's
+"Paris" for the shared-speaker listening. Ten picks are already-known artists, so 50 were
+logged as new.
+
+**Structure — a day:**
+- **Paris wakes:** Dutronc's "Il est cinq heures, Paris s'éveille," Bechet's "Si tu vois ma
+  mère" (the *Midnight in Paris* opener), Hardy, Django's "Minor Swing," Paris Combo,
+  Josephine Baker, Thomas Dutronc's "J'aime plus Paris."
+- **Walking the city:** Joe Dassin's "Champs-Élysées," Gainsbourg's "Le poinçonneur des
+  Lilas" (the metro ticket-puncher), Ratatouille's "Le Festin," Amélie, France Gall, Zaz,
+  Négresses Vertes, Manu Chao, Amadou & Mariam, Grace Potter's "Paris (Ooh La La)," Yael
+  Naim, then the modern stretch: Phoenix, Taylor, Polo & Pan, L'Impératrice, MC Solaar,
+  Christine and the Queens, Clara Luciani, Angèle, Vianney, Stromae, Indila, and Tellier's
+  long "La ritournelle."
+- **Golden hour:** Ella's "I Love Paris," Sinatra's "April in Paris," Piaf's "La vie en
+  rose," Aznavour's Montmartre "La bohème," Montand, Brel, Gainsbourg & Bardot, Trenet,
+  Legrand, "Nuages," Dexter Gordon, Bud Powell's "Parisian Thoroughfare," Gotan Project,
+  Biolay, and "Non, je ne regrette rien."
+- **Night out:** Juliette Armanet's "Le dernier jour du disco," St Germain's "Rose rouge,"
+  Caravan Palace's electro-swing, then French touch: "Digital Love," "Music Sounds Better
+  With You," Cassius, "D.A.N.C.E.," Breakbot, and "Something About Us" to cool it down.
+- **Back at the hotel:** Air ("La femme d'argent," "Playground Love"), Miles's "Générique,"
+  Satie's Gymnopédie, "Clair de lune," and Tiersen's "Comptine" to end.
+
+**Verify:** 63 candidates, all resolved. Two drifted: Kenny Clarke's "Paris" came back as a
+Miles/Coltrane 1960 Olympia bootleg (cut), and St Germain's "Rose rouge" came back as a
+10-minute Ron Trent remix (swapped for the *Tourist* original). Peyroux's "La vie en rose"
+was cut so the song appears only once.
+
+**Cover:** zinc mansard rooftops and chimney pots, with the sky going from pink dawn to
+violet dusk (the energy-arc composition). City name and landmark nouns were left out per
+the attractor rule, and no tower appeared. Seed 2611; the Pollinations watermark was
+cropped off (`covers/paris_day.jpg`).
+
+**Possible tweaks:** more current French pop (Pomme, Feu! Chatterton, Ibrahim Maalouf) if
+the speaker sessions want it; trim the chanson block if golden hour runs long.
+
+---
+
 ## 🤖 Haunted House Chores
 **Link:** https://open.spotify.com/playlist/5qsLBl7lT2oQrcDIqdxeUb
 **Built:** 2026-10-04 · **Recipe:** 13 — Occasion + 16 — Thematic thread + 9 — Energy arc · **37 tracks · 1700s→2025** (revised spookier same day)
