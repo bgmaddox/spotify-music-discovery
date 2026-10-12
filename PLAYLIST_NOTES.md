@@ -12,7 +12,7 @@ the structure, and anything to tweak.
 
 ## 🤖 Paris, du matin au soir
 **Link:** https://open.spotify.com/playlist/5q52DPpAWt16SUcLQcvTui
-**Built:** 2026-10-12 · **Recipe:** 13 — Occasion + 9 — Energy arc + 17 — Sound of a place + 34 — Other tongues · **60 tracks · 3h54m · 1930s→2020s**
+**Built:** 2026-10-12 · **Recipe:** 13 — Occasion + 9 — Energy arc + 17 — Sound of a place + 34 — Other tongues · **61 tracks · 3h59m · 1930s→2020s**
 
 **The brief:** a Paris playlist for the upcoming trip. It has to cover long hours on the plane
 plus hotel time, and it'll play on a speaker for two, not just in headphones. Some French is
@@ -49,7 +49,8 @@ logged as new.
 - **Night out:** Juliette Armanet's "Le dernier jour du disco," St Germain's "Rose rouge,"
   Caravan Palace's electro-swing, then French touch: "Digital Love," "Music Sounds Better
   With You," Cassius, "D.A.N.C.E.," Breakbot, and "Something About Us" to cool it down.
-- **Back at the hotel:** Air ("La femme d'argent," "Playground Love"), Miles's "Générique,"
+- **Back at the hotel:** Air ("La femme d'argent," "Playground Love"), Gainsbourg & Birkin's
+  "Je t'aime… moi non plus" (added after the build, once explicit content was OK'd), Miles's "Générique,"
   Satie's Gymnopédie, "Clair de lune," and Tiersen's "Comptine" to end.
 
 **Verify:** 63 candidates, all resolved. Two drifted: Kenny Clarke's "Paris" came back as a
