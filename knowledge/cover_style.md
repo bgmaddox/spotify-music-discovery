@@ -69,6 +69,11 @@ weather, architecture. Avoid faces/figures (AI mangles them).
 ## Conventions
 
 - **Seed:** record the `--seed` used per cover so a cover can be regenerated identically.
+  Only Pollinations honours it; Cloudflare Workers AI (the default backend since 2026-11-06)
+  rejects `seed`, so for those covers record "seed n/a (cloudflare)" and keep the file.
+- **Cloudflare renders the impasto style more faithfully than Pollinations did** (first run,
+  Talking Back: real brushwork, no watermark). It takes "mirrored" literally — expect exact
+  bilateral symmetry if the prompt asks for it.
 - **One subject, uncluttered.** A single strong image beats a busy collage at thumbnail size.
 - **No text, ever** — the playlist name carries the words; the cover is pure atmosphere.
 - **Landmarks are an attractor — name the place and you get the postcard.** The Recipe 17

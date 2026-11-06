@@ -53,7 +53,7 @@ from discovery_log import (
     _cmd_log_artists,
     _cmd_log_recent,
 )
-from cover_art import _cmd_generate_cover
+from cover_art import add_generate_cover_args
 from genre_map import _cmd_find as _cmd_genre_find
 from genre_map import _cmd_neighbors as _cmd_genre_neighbors
 from lastfm import _cmd_artist_tags, _cmd_similar_artists, _cmd_similar_tracks
@@ -219,14 +219,12 @@ def main() -> int:
     bp.add_argument("--public", action="store_true", help="Make the playlist public.")
     bp.set_defaults(func=_cmd_build_playlist)
 
-    gc = sub.add_parser(
-        "generate-cover", help="Generate a square cover image via Pollinations (free)."
+    add_generate_cover_args(
+        sub.add_parser(
+            "generate-cover",
+            help="Generate a square cover image (Cloudflare Workers AI, falls back to Pollinations).",
+        )
     )
-    gc.add_argument("prompt", help="Image description (no text/words render well).")
-    gc.add_argument("--out", help="Output path (default: a temp .jpg).")
-    gc.add_argument("--size", type=int, default=1024, help="Square edge in px.")
-    gc.add_argument("--seed", type=int, default=None, help="Seed for reproducibility.")
-    gc.set_defaults(func=_cmd_generate_cover)
 
     spi = sub.add_parser(
         "set-playlist-image", help="Upload a cover image to an existing playlist."

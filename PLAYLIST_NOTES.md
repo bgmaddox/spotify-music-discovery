@@ -101,10 +101,11 @@ and Drive-By Truckers (Isbell's old band) gets the last word on the Skynyrd–Yo
 Alabama" swapped to *Second Helping*, and Etta's "Wallflower" swapped off the *Back to the
 Future* soundtrack (which also credited Richard Berry) to the Modern single version. Ledger: 12 new, 12 skipped as known.
 
-**Cover:** not set yet. Pollinations returned 402 (payment required) on the first attempt,
-the same block hit on Sep 29 and Oct 4. Planned prompt: two old radio towers on opposite
-hilltops facing each other across a dark valley, arcs of signal crossing between them, in
-brass, concrete grey and amber (the new Recipe 23 rule is call and response, mirrored). Seed 2324.
+**Cover:** two old radio towers on opposite hilltops facing each other across a dark valley,
+with arcs of amber signal crossing between them (the new Recipe 23 rule: call and response,
+mirrored). The generator took "mirrored" literally and returned an exact left/right mirror
+image, which suits the concept. Pollinations 402'd, so this was the **first cover from the new
+Cloudflare Workers AI backend**; seed n/a (cloudflare), `covers/talking_back.jpg`.
 
 **Possible tweaks:** more roots rounds (Loretta's answer records, the "He'll Have to Go" →
 "He'll Have to Stay" pair), a Common vs. Ice Cube round, or a clean edit without the 1996 and

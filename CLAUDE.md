@@ -380,7 +380,12 @@ python cli.py -h                   # one entry point for every primitive (Phase 
 - **Playlist covers:** the Claude-built playlists share a "Painterly worlds" visual
   system so they read as one collection (the visual counterpart to the `🤖 ` prefix).
   **Read `knowledge/cover_style.md` before generating any cover** — it fixes the style
-  (textured impasto oil, no text) and maps palette→genre and composition→recipe. Flow:
+  (textured impasto oil, no text) and maps palette→genre and composition→recipe.
+  **Backend:** `cover_art.py` tries **Cloudflare Workers AI** (FLUX.1 schnell, keys
+  `CLOUDFLARE_ACCOUNT_ID`/`CLOUDFLARE_AI_TOKEN` in `.env`, free 10k neurons/day ≈ 170 covers)
+  first, then falls back to Pollinations (keyless, now often 402s; watermark auto-cropped).
+  Cloudflare **rejects `seed`**, so its covers aren't reproducible — the file in `covers/` is
+  the record. Force one with `--backend cloudflare|pollinations`. Flow:
   `cli.py generate-cover "<prompt>" --out covers/<name>.jpg` → `cli.py set-playlist-image <id> covers/<name>.jpg`.
   Generated covers live in the gitignored `covers/` folder (regenerable, already on Spotify).
   Runs from the local CLI or Pi (needs the write token), never the read-only MCP.
