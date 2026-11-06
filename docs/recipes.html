@@ -349,7 +349,7 @@
   <div id="statsPanel"></div>
 
   <footer id="foot">
-    Built from <code>RECIPES.md</code> + <code>PLAYLIST_NOTES.md</code> + the taste dump · 36 recipes · 44 playlists · stats · self-contained, no network needed.
+    Built from <code>RECIPES.md</code> + <code>PLAYLIST_NOTES.md</code> + the taste dump · 36 recipes · 46 playlists · stats · self-contained, no network needed.
   </footer>
 </div>
 
@@ -935,6 +935,22 @@ const RECIPES = [
 // inferred, not captured live. `cat` reuses the recipe filter taxonomy so the chips work
 // on both tabs.
 const PLAYLISTS = [
+  {name:"🤖 Class of 1971", url:"https://open.spotify.com/playlist/2iMXyNwURZrmzgfvIGVgw7",
+   date:"2026-11-06", recipe:"24 — Class of 19XX", tag:"Year slice",
+   tracks:28, cat:["discover","ordered"], accent:"#c0742f", reconstructed:false,
+   why:`First run of Recipe 24: hold one year fixed and cut sideways through every lane of the library. The year was left to me, and 1971 is hard to beat. It is the year of John Prine's debut, <i>Coat of Many Colors</i> (a canon near-miss here), <i>Blue</i>, <i>Tapestry</i>, <i>What's Going On</i>, <i>There's a Riot Goin' On</i>, the Allmans <i>At Fillmore East</i> and <i>Sticky Fingers</i>. Even the hip-hop half gets an ancestor: Gil Scott-Heron and the Last Poets were putting spoken word over drums that year. <b>Keith Jarrett, Taj Mahal, Stevie, The Band, Townes and Bill Withers</b> are the library anchors.`,
+   structure:`<b>Nashville &amp; the songwriters:</b> Prine, Kristofferson, Dolly, Loretta &amp; Conway, Cash's "Man in Black," Townes. <b>Roots rock:</b> Little Feat's first "Willin'," "Life Is a Carnival," Taj Mahal, "Dead Flowers," "Statesboro Blues" live, "Going to California." <b>The confessional turn:</b> "A Case of You" (Plant wrote "California" about Joni, hence the seam), Carole King, Cohen, Rodriguez, "Life on Mars?" <b>Soul gets political:</b> Withers, Al Green, Stevie's first self-produced album, "Inner City Blues," "Family Affair," "Shaft." <b>Before rap:</b> Gil Scott-Heron, the Last Poets. <b>Cosmic:</b> Jarrett, Alice Coltrane, and "Maggot Brain" to close.`,
+   tweaks:`28/28 resolved, but five matched the wrong <i>release</i> and were re-searched by album. "Willin'" matched the 1972 re-cut, and "Carnival" matched the <i>Last Waltz</i> live take. "Man in Black" and "Mourning of a Star" matched anthologies. All 28 now point to 1971 originals. Next: a Vol. 2 (Who's Next, <i>Pearl</i>, Nilsson, Merle), or run the recipe on 1994 for the Illmatic/alt-country year.`,
+   cover:`a lone sun-faded camper van by an empty two-lane highway at the last moment of a summer dusk, with the new Recipe 24 rule of one frozen instant. Seed 1971. It came back more photoreal than painterly; the watermark was cropped.`},
+
+  {name:"🤖 Talking Back — answer songs & feuds", url:"https://open.spotify.com/playlist/1I9j1LfAZFFqhxBs09xfiE",
+   date:"2026-11-06", recipe:"23 — Answer songs & feuds", tag:"Dialogue",
+   tracks:24, cat:["discover","ordered"], accent:"#8a6d3b", reconstructed:false,
+   why:`First run of Recipe 23: songs written in reply to other songs, played statement first and answer second. The answer record is a form shared by both halves of the library, from 1950s country answer songs to hip-hop diss tracks. It is anchored on top artists: <b>Eminem</b> gets his own volley, <b>Kendrick</b> the whole 2024 war, <b>Dolly</b> is answered from the other woman's side, and <b>Drive-By Truckers</b> have the last word on Skynyrd vs. Neil Young.`,
+   structure:`Chronological by first shot. Hank Thompson → <b>Kitty Wells</b> (1952, same melody, her first #1). Hank Ballard's "Annie" → <b>Etta James</b>. "Southern Man" → "Sweet Home Alabama" → DBT's "Ronnie and Neil." "Jolene" → <b>Cam's "Diane."</b> UTFO → <b>Roxanne Shanté</b>, which started the Roxanne Wars. "Who Shot Ya?" → "Hit 'Em Up." "Takeover" → "Ether." Em's "Not Alike" → MGK's "Rap Devil" → "Killshot." Then the 2024 volley in release order: "Like That" → "Push Ups" → "euphoria" → "Family Matters" → "meet the grahams" → "Not Like Us."`,
+   tweaks:`24/24 resolved. "Sweet Home Alabama" was moved off a hits comp to <i>Second Helping</i>, and Etta's "Wallflower" off the <i>Back to the Future</i> soundtrack to the Modern single. Drake's "Taylor Made" and Kendrick's "6:16 in LA" were never on streaming, so they are skipped. Next: more country rounds, Common vs. Ice Cube, or a clean family edit.`,
+   cover:`not set yet. Pollinations returned 402 again. Planned: two radio towers facing each other across a dark valley, with signal arcing between them (call and response). Seed 2324.`},
+
   {name:"🤖 Paris, du matin au soir", url:"https://open.spotify.com/playlist/5q52DPpAWt16SUcLQcvTui",
    date:"2026-10-12", recipe:"13 — Occasion + 9 — Energy arc + 17 — Sound of a place + 34 — Other tongues", tag:"Occasion",
    tracks:61, cat:["ordered"], accent:"#b5617a", reconstructed:false,

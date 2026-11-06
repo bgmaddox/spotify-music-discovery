@@ -62,12 +62,20 @@ weather, architecture. Avoid faces/figures (AI mangles them).
 | Instrument portrait (30)| the instrument itself, single and central, against a horizon that shifts across scenes left-to-right |
 | Producer / label (31)   | one room, empty — the single space every record on the playlist passed through |
 | Wordless (33)           | a performance space with the performer absent — the vacant center is the subject |
+| Sound of a place (17)   | the place at its own eye level — its ordinary built environment, the famous view refused |
+| Answer songs (23)       | two matching elements facing each other across a divide — call and response, mirrored |
+| Class of 19XX (24)      | one frozen instant of that year — a single still scene, everything in frame from the same moment |
 
 ## Conventions
 
 - **Seed:** record the `--seed` used per cover so a cover can be regenerated identically.
 - **One subject, uncluttered.** A single strong image beats a busy collage at thumbnail size.
 - **No text, ever** — the playlist name carries the words; the cover is pure atmosphere.
+- **Landmarks are an attractor — name the place and you get the postcard.** The Recipe 17
+  Paris cover (2026-08-29) asked for banlieue tower blocks and got a giant centered Eiffel
+  Tower, garbled text and all, because "Paris" was in the prompt. Fix: drop the city name and
+  every landmark noun, and describe the built environment literally (slab blocks, sodium
+  streetlights, motorway). Seed 4471 landed it; seed 9314 is the cautionary one.
 - **Rooms and interiors resist the painterly style.** Empty-room and stage subjects come back
   photoreal no matter how the style line is weighted (four attempts on the Recipe 33 cover,
   2026-08-15, all photoreal). Instruments, landscapes and weather take the impasto treatment

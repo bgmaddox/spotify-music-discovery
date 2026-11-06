@@ -10,6 +10,108 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 Class of 1971
+**Link:** https://open.spotify.com/playlist/2iMXyNwURZrmzgfvIGVgw7
+**Built:** 2026-11-06 · **Recipe:** 24 — Class of 19XX (first run of the recipe) · **28 tracks · all released 1971**
+
+**Why 1971:** the user left the year to me. 1971 has a case as the strongest single year of
+the album era, and it is strong in nearly every lane this library lives in. Country and
+songwriter records: John Prine's debut, *Coat of Many Colors* (a `near_miss` on the Paste
+canon tier: lots of Dolly plays, none of that album), Kristofferson, Townes. Soul: *What's
+Going On*, *There's a Riot Goin' On*, *Shaft*, *Just As I Am*. Roots rock: *At Fillmore East*
+(the root of the Gov't Mule lane), *Sticky Fingers*, *Cahoots*. Even the hip-hop cluster gets
+a real ancestor, because Gil Scott-Heron and the Last Poets were cutting spoken word over
+drums that year. Keith Jarrett and Taj Mahal, both long-term top artists, had 1971 records too.
+
+**Structure (grouped by lane, per the recipe):**
+- **Nashville & the songwriters:** "Angel from Montgomery," "Loving Her Was Easier,"
+  "Coat of Many Colors," Loretta & Conway's "After the Fire Is Gone," "Man in Black,"
+  Townes's "Rake." *1971 was when the songwriter took over country from the session system.*
+- **Roots rock:** Little Feat's first "Willin'," "Life Is a Carnival" (Toussaint horns), Taj
+  Mahal, "Dead Flowers," "Statesboro Blues" live at the Fillmore, "Going to California."
+  *Rock's turn back toward the South and country after the late-60s psychedelia.*
+- **The confessional turn:** "A Case of You" (Plant wrote "Going to California" about Joni,
+  hence the seam), "It's Too Late," "Famous Blue Raincoat," Rodriguez's "Cause," "Life on Mars?"
+  *Blue and Tapestry made the singer-songwriter album the commercial center.*
+- **Soul gets political:** "Ain't No Sunshine," "Tired of Being Alone," Stevie's "If You
+  Really Love Me" (his first self-produced album), "Inner City Blues," "Family Affair,"
+  "Theme from Shaft." *Motown's auteurs broke the factory model.*
+- **Before rap:** "The Revolution Will Not Be Televised," the Last Poets' "This Is Madness."
+  *The spoken-word-over-drums template, seven years before "Rapper's Delight."*
+- **Cosmic:** Keith Jarrett's "The Mourning of a Star," Alice Coltrane's "Journey in
+  Satchidananda," and Funkadelic's ten-minute "Maggot Brain" to close.
+  *Spiritual jazz, and funk with the guitar solo as prayer.*
+
+**Verify:** 28/28 resolved. Five came back on the wrong *release*, and each was re-searched by
+album: "Willin'" matched the 1972 *Sailin' Shoes* re-cut (swapped for the 1971 debut original),
+"Life Is a Carnival" matched the *Last Waltz* live take (swapped to *Cahoots*), "Man in Black"
+and "The Mourning of a Star" matched compilations (swapped to the 1971 albums). "After the Fire
+Is Gone" is a 1987 compilation master of the 1971 single, kept. All 28 are original 1971
+releases. Ledger: 20 new (Prine and Joni weren't in the known set, surprisingly), 8 skipped as known.
+
+**Cover:** a lone sun-faded camper van by an empty two-lane highway at the last moment of a
+summer dusk, with wires overhead. The Recipe 24 composition (new rule) is one frozen instant.
+Seed 1971. It came back more photoreal than painterly, and the Pollinations watermark and a
+garbled caption were cropped off (`covers/class_of_1971.jpg`).
+
+**Possible tweaks:** a second-disc "Class of 1971, Vol. 2" (Who's Next, *Pearl*, *Nilsson
+Schmilsson*, Cat Stevens, Merle, Bob Marley's early singles); or run Recipe 24 again on 1994
+for the hip-hop/alt-country year (Illmatic, Southernplayalistic, *Grace*, *American Recordings*).
+
+---
+
+## 🤖 Talking Back — answer songs & feuds
+**Link:** https://open.spotify.com/playlist/1I9j1LfAZFFqhxBs09xfiE
+**Built:** 2026-11-06 · **Recipe:** 23 — Answer songs & feuds (first run of the recipe) · **24 tracks · 10 dialogues · 1952→2024** · explicit
+
+**Why these:** Recipe 23 was the unused recipe that best fit "fun and interesting." Every pair
+is an argument you can hear both sides of, and the answer record is a tradition shared by
+both halves of this library: country's 1950s answer songs and hip-hop's diss tracks are the
+same form. The anchors are the user's own top artists. Eminem (#2 all-time) gets his own
+volley, Kendrick gets the whole 2024 war, Dolly gets answered from the other woman's side,
+and Drive-By Truckers (Isbell's old band) gets the last word on the Skynyrd–Young feud.
+
+**The dialogues (in statement → answer order, chronological by first shot):**
+1. **Hank Thompson "The Wild Side of Life" → Kitty Wells "It Wasn't God Who Made Honky Tonk
+   Angels"** (1952). He blames the woman; she blames the men. It's the same melody, and it
+   made her the first female country star with a #1.
+2. **Hank Ballard "Work with Me Annie" → Etta James "The Wallflower (Roll with Me Henry)"**
+   (1954–55). A whole "Annie" series of answers; Etta's reply, cut at seventeen, is the one
+   that lasted.
+3. **Neil Young "Southern Man" → Lynyrd Skynyrd "Sweet Home Alabama" → Drive-By Truckers
+   "Ronnie and Neil"** (1970/74/2001). Young indicts the South; Skynyrd names him in the lyric;
+   thirty years later Patterson Hood explains that the two were friends and fans of each other.
+4. **Dolly Parton "Jolene" → Cam "Diane"** (1973/2017). Cam wrote it as the reverse view: the
+   other woman confessing to the wife.
+5. **UTFO "Roxanne, Roxanne" → Roxanne Shanté "Roxanne's Revenge"** (1984). A 14-year-old
+   from Queensbridge answered over the instrumental and started the Roxanne Wars, which grew
+   to dozens of records.
+6. **The Notorious B.I.G. "Who Shot Ya?" → 2Pac "Hit 'Em Up"** (1995/96). Pac heard the first
+   as a taunt about his shooting; the reply is the most notorious diss on record.
+7. **JAY-Z "Takeover" → Nas "Ether"** (2001). Jay goes after Nas on *The Blueprint*; Nas's
+   answer on *Stillmatic* is generally scored the win.
+8. **Eminem "Not Alike" → MGK "Rap Devil" → Eminem "Killshot"** (2018). Em fires on *Kamikaze*,
+   MGK answers within a week, and Em closes it eleven days later.
+9. **The 2024 volley, in release order:** Future/Metro/Kendrick "Like That" → Drake "Push Ups"
+   → Kendrick "euphoria" → Drake "Family Matters" → Kendrick "meet the grahams" (about twenty
+   minutes later) → "Not Like Us." Drake's "Taylor Made Freestyle" and Kendrick's "6:16 in LA"
+   were never on streaming, so the chain skips them. The remaining six still read as one argument.
+
+**Verify:** 24/24 resolved. Two came from greatest-hits comps and were re-searched: "Sweet Home
+Alabama" swapped to *Second Helping*, and Etta's "Wallflower" swapped off the *Back to the
+Future* soundtrack (which also credited Richard Berry) to the Modern single version. Ledger: 12 new, 12 skipped as known.
+
+**Cover:** not set yet. Pollinations returned 402 (payment required) on the first attempt,
+the same block hit on Sep 29 and Oct 4. Planned prompt: two old radio towers on opposite
+hilltops facing each other across a dark valley, arcs of signal crossing between them, in
+brass, concrete grey and amber (the new Recipe 23 rule is call and response, mirrored). Seed 2324.
+
+**Possible tweaks:** more roots rounds (Loretta's answer records, the "He'll Have to Go" →
+"He'll Have to Stay" pair), a Common vs. Ice Cube round, or a clean edit without the 1996 and
+2024 rounds for family play.
+
+---
+
 ## 🤖 Paris, du matin au soir
 **Link:** https://open.spotify.com/playlist/5q52DPpAWt16SUcLQcvTui
 **Built:** 2026-10-12 · **Recipe:** 13 — Occasion + 9 — Energy arc + 17 — Sound of a place + 34 — Other tongues · **61 tracks · 3h59m · 1930s→2020s**
