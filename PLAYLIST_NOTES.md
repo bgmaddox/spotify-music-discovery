@@ -10,6 +10,39 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 Between the Hedges
+**Link:** https://open.spotify.com/playlist/1GSh1kZcg9msGjQ5o8eIL8
+**Built:** 2026-11-14 · **Recipe:** 13 — Occasion + 17 — Sound of a place + 9 — Energy arc · **31 tracks · ~1h55m**
+
+**Why:** a Saturday hype mix for UGA games. Instead of the generic stadium-anthem pile
+("Seven Nation Army," "Sandstorm," which belong to every school), every artist is
+**from Georgia**: Athens, Macon, Augusta, Atlanta. The library already leans that way:
+**OutKast, Big Boi, André 3000 and Childish Gambino** are long-term top artists, and
+**Drive-By Truckers** (Athens) bridge the Americana side. The UGA Redcoat Band bookends it.
+
+**Structure (a climb to kickoff):**
+- **Tailgate warm-up:** Redcoat "Pregame Fanfare," "The Devil Went Down to Georgia," Georgia
+  Satellites, Black Crowes, Allmans' "Statesboro Blues," DBT's "Let There Be Rock."
+- **Athens & the old guard:** R.E.M., the B-52's "Love Shack," Little Richard (Macon), James
+  Brown (Augusta).
+- **Small-town country:** Zac Brown Band, Luke Bryan, Jason Aldean.
+- **Bridge:** Redcoat "Bulldog March Medley," then the turn to Atlanta.
+- **Atlanta climb:** "Hey Ya!," "The Way You Move," Kris Kross, Soulja Boy, Ciara, "Yeah!,"
+  "Welcome to Atlanta," T.I., Gnarls Barkley, "Bonfire," Migos, Future.
+- **Kickoff:** "B.O.B.," Luda's "Stand Up," "Get Low," "Turn Down for What," then Redcoat's
+  "Glory" to close.
+
+**Notes:** 30/30 candidates verified. "Battle Hymn of the Bulldog Nation" and "Glory Glory"
+both matched the same 42-second "Glory" cut, so the band tracks were picked from the
+official *Gameday Faves: Georgia Bulldogs Classics* album instead. Several tracks are explicit
+(Migos, Future, Gambino, Lil Jon). **Cover:** a privet hedge running along the sideline into a
+red-and-black crowd at golden hour (the Occasion rule). The first try was photoreal with
+garbled scoreboard text, so the second prompt dropped signs and moved in close.
+**Tweaks:** a clean edit for kids (swap Migos/Future/"Bonfire"/"Get Low" for Ying Yang
+Twins' clean edits or more Redcoat cuts), or add Munson radio calls if they turn up.
+
+---
+
 ## 🤖 Class of 1971
 **Link:** https://open.spotify.com/playlist/2iMXyNwURZrmzgfvIGVgw7
 **Built:** 2026-11-06 · **Recipe:** 24 — Class of 19XX (first run of the recipe) · **28 tracks · all released 1971**
