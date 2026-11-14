@@ -10,6 +10,109 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 Christmas Time Is Here
+**Link:** https://open.spotify.com/playlist/1PNsa81Vu6FJu9EQ68tlRi
+**Built:** 2026-11-14 · **Recipe:** 13 — Occasion + 9 — Energy arc · **45 tracks · 2h16m**
+
+**The brief:** built as a pair with the Thanksgiving mix after the Halloween and birthday
+playlists went over well. It's a family Christmas mix for the car and the house: kid-safe,
+and something for every age.
+
+**Taste rationale.** The household's real December listening is in the merged history.
+**A Charlie Brown Christmas** has 118 plays (heaviest in 2021–22, "O Tannenbaum" the top
+cut at 16), which makes it one of the top albums overall, so the Guaraldi trio bookends the
+mix. Past December sessions also include **Bing Crosby**, both **Trans-Siberian Orchestra** albums,
+Mariah's *Merry Christmas*, *Christmas Remixed* (Andy Williams and friends) and **Aloe Blacc's
+*Christmas Funk***, and each gets a seat. Library artists who made Christmas records bend
+the rest: Stevie, Satchmo, The Band, Dolly, Johnny Cash, Tom Petty.
+
+**Structure.**
+- **By the tree (1–8):** "O Tannenbaum" → "White Christmas" → "The Christmas Song" → "'Zat You,
+  Santa Claus?" → "Let It Snow" → Ella's "Sleigh Ride" → "Most Wonderful Time" → Judy
+  Garland's "Have Yourself a Merry Little Christmas."
+- **Car singalong (9–19):** Brenda Lee → "Jingle Bell Rock" → "Run Rudolph Run" → "Little Saint
+  Nick" → the Ronettes' "Sleigh Ride" → Darlene Love → Jackson 5 → Stevie's "What Christmas
+  Means to Me" → Otis → Aloe Blacc "I Can't Wait for Christmas" → "Christmas in Hollis."
+- **Kid zone (20–26):** Guaraldi's "Skating" as the pivot → Rudolph → "Holly Jolly" → Frosty →
+  "Mr. Grinch" → the Chipmunks → "Snoopy's Christmas."
+- **Pop peak (27–35):** Mariah → "Last Christmas" → "Santa Tell Me" → "Underneath the Tree" →
+  "Christmas Tree Farm" → "Step Into Christmas" → "Wonderful Christmastime" → Bublé → TSO's
+  "Christmas Eve / Sarajevo 12/24" as the climax.
+- **Fireside (36–42):** Kacey's "Ribbons and Bows" → The Band's "Christmas Must Be Tonight" →
+  Tom Petty → "Blue Christmas" → Dolly's "Hard Candy Christmas" → Cash's "Little Drummer Boy"
+  → Sufjan's "Put the Lights on the Tree."
+- **Goodnight (43–45):** "Feliz Navidad" (last singalong) → Bing's "Silent Night" →
+  "Christmas Time Is Here (Vocal)."
+
+**Verify notes.** 45/45 resolved and nothing is flagged explicit. Aloe Blacc's title search
+matched **"Funky Ass Christmas"**, so I swapped in "I Can't Wait for Christmas" from the same
+album. The Beach Boys matched the 1991 remix and Sufjan matched a compilation, so both were
+re-pinned to the original albums. Nothing was logged to the discovery ledger because this is
+an occasion set.
+
+**Cover:** the same white farmhouse, winding road and stone bridge as the Thanksgiving cover,
+now in snow at blue dusk with the lit tree in the window (Occasion rule; palette cold blue /
+hearth gold / snow). Cloudflare, seed n/a. It came back with a fake painter's signature
+bottom-left ("Ssrin 2019"), so I cropped a 90% square anchored top-right and upscaled it.
+
+**Tweaks:** cut the Chipmunks first if the grown-ups mutiny. Bluey has Christmas
+episodes and songs if the kids want more. Other options: the rest of *Christmas Funk*, or
+"Christmas Wrapping" by the Waitresses.
+
+---
+
+## 🤖 Over the River — a Thanksgiving mix
+**Link:** https://open.spotify.com/playlist/4mxI6gfiv9FBtvuKYgVY1Y
+**Built:** 2026-11-14 · **Recipe:** 13 — Occasion + 9 — Energy arc · **39 tracks · 2h17m**
+
+**The brief:** a family Thanksgiving playlist for the car and the house, the companion to
+the Christmas mix. It needs to be kid-safe.
+
+**Why this shape.** Very few songs are actually about Thanksgiving, so a strict Recipe 16
+filter (every track audibly on-theme) would come up short. Instead, the day's parts carry the
+theme: **the drive, family, the food, giving thanks, and the evening**. Every track
+fits one of them, and the arc follows the day itself.
+
+**Taste rationale.** Guaraldi's *A Charlie Brown Thanksgiving* cues ("Thanksgiving Theme,"
+"Little Birdie") tie it to the household's favorite holiday record. Library anchors are
+**Edward Sharpe's "Home"** (Edward Sharpe had 757 plays in the 2013–14 iTunes era), **Bill Withers**, **Sly**,
+**Satchmo** and **Neil Young**. "Sunday Candy" is the hip-hop side's grandma song, and it's clean.
+
+**Structure.**
+- **The drive (1–9):** "Thanksgiving Theme" → "Country Roads" → "On the Road Again" → "Life Is a
+  Highway" (the *Cars* version kids know) → "500 Miles" → Sharon Jones's "This Land Is Your
+  Land" → "Wagon Wheel" → "Be Thankful for What You Got" → "Home."
+- **Family (10–14):** "Our House" → "We Are Family" → "Grandma's Feather Bed" → "Grandma's
+  Hands" → "Sunday Candy."
+- **The kitchen (15–23):** "Pass the Peas" → "Green Onions" → "Mashed Potato Time" → Ray Charles
+  & James Taylor's "Sweet Potato Pie" → "Jambalaya" → "Banana Pancakes" → "Chicken Fried" →
+  "Be Our Guest" → Ratatouille's "Le Festin."
+- **Grace (24–32):** "Little Birdie" → Sly's "Thank You" → "Kind & Generous" → "Thank You for
+  Being a Friend" → "Count on Me" → "You've Got a Friend in Me" → Coco's "Remember Me (Dúo)"
+  → "Gracias a la Vida" → "What a Wonderful World."
+- **Pie & singalong (33–36):** Sandler's "The Thanksgiving Song" → "Lean on Me" → "Ain't No
+  Mountain High Enough" → "Stand By Me."
+- **Evening (37–39):** "Harvest Moon" → George Winston's "Thanksgiving" → "Simple Gifts" (Yo-Yo
+  Ma & Alison Krauss).
+
+**Verify notes.** 39/39 resolved and nothing is flagged explicit. "Count on Me" first matched
+a compilation, so it was re-pinned to *Doo-Wops & Hooligans*. "Harvest Moon" also appears on
+Pumpkin Park Party, which is fine since the audiences don't overlap. Nothing was logged to the ledger (occasion set).
+
+**Lyric check.** "Chicken Fried" mentions a cold beer, and "Be Thankful for What You Got" has
+the "gangsta lean" line. Both are radio-clean. "Alice's Restaurant" was deliberately left out:
+it's the classic grown-ups' Thanksgiving record, but not one for the kids (the draft-board section).
+
+**Cover:** a white farmhouse up a winding road over a stone bridge, autumn maples in burnt
+orange and gold, every window lit, chimney smoke (Occasion rule). Cloudflare, seed n/a. It
+was generated deliberately as a matched pair with the Christmas cover. The same fake-signature
+crop was applied.
+
+**Tweaks:** add "Alice's Restaurant" after the kids are in bed. If the drive runs long, the
+kitchen block can take more food songs: "Savoy Truffle" or "Blueberry Hill."
+
+---
+
 ## 🤖 Between the Hedges
 **Link:** https://open.spotify.com/playlist/1GSh1kZcg9msGjQ5o8eIL8
 **Built:** 2026-11-14 · **Recipe:** 13 — Occasion + 17 — Sound of a place + 9 — Energy arc · **31 tracks · ~1h55m**

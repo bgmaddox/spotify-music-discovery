@@ -88,3 +88,8 @@ weather, architecture. Avoid faces/figures (AI mangles them).
 - **Vary the subject across covers, not just the palette.** "Instrument leaning against a wall
   in warm light" is the generator's default attractor and two playlists in a row landed on it —
   they read as the same record at thumbnail size. Check the previous cover before generating.
+- **Cloudflare/FLUX forges painter's signatures.** Both 2026-11-14 holiday covers came back
+  with a fake signature in the bottom-left corner ("Ssrin 2019"), despite the no-text line.
+  Check the corners. The fix: crop a 90% square anchored away from the signature, then upscale to 1024.
+- **Paired covers:** for a playlist pair (Thanksgiving/Christmas), use the same scene and swap
+  the season. The prompt keeps the subject nouns identical and changes only weather and palette.
