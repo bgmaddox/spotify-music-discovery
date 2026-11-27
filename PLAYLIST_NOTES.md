@@ -10,6 +10,62 @@ the structure, and anything to tweak.
 
 ---
 
+## 🤖 Dad's Jukebox
+**Link:** https://open.spotify.com/playlist/3HmY17UCj7lJK8b78p9GlX
+**Built:** 2026-11-27 · **Recipe:** 6 — Lateral (Last.fm) + 11 — Covers pair + 9 — Energy arc · **47 tracks · 2h50m**
+
+**The brief:** a gift playlist for Dad, who loves Leonard Cohen, George Thorogood, the Beach Boys,
+Elvis and that era. It mixes his favorites with new music in the same vein that he probably
+hasn't heard.
+
+**Taste rationale.** This is built for someone else, so the taste dump wasn't the filter. The
+four favorites are the seeds. Last.fm `similar_artists` on each gave the neighborhood: Cohen →
+Townes, Jackson C. Frank, Nick Cave; Thorogood → Fabulous Thunderbirds, Georgia Satellites;
+Beach Boys → Dennis Wilson, the Millennium, the Zombies, Jan & Dean; Elvis → Orbison and the
+Sun rockabilly crowd. The "new" picks come from two directions. Some are **modern torch-carriers**
+(JD McPherson, Nick Waterhouse and Imelda May for Sun-era rockabilly; the Explorers Club, Fleet
+Foxes and Allah-Las for Pet Sounds harmony and surf jangle; Bill Callahan, Father John Misty and
+Tindersticks for Cohen's baritone; Orville Peck, Chris Isaak and Leon Bridges for the croon;
+Larkin Poe, Gary Clark Jr., Seasick Steve and Marcus King for the roadhouse). Others are the
+**older names behind the famous ones** (Charlie Feathers, Hound Dog Taylor, whose slide band
+Thorogood modeled the Destroyers on, the Millennium, and Jackson C. Frank).
+
+**Structure.** About 15 favorites, 32 finds, with an energy arc that dips and comes back:
+- **Sun Records jukebox (1–6):** "Mystery Train" → JD McPherson → Nick Waterhouse → "Little
+  Sister" → Charlie Feathers → Imelda May.
+- **California (7–16):** "Wouldn't It Be Nice" → Explorers Club "Forever" → "Don't Worry Baby"
+  → "Surf City" → Zombies → Fleet Foxes → the Millennium → Allah-Las → "God Only Knows" →
+  Dennis Wilson "River Song."
+- **Tower of Song (17–27):** "Suzanne" → Townes "Waitin' Round to Die" (live) → "So Long,
+  Marianne" → "Blues Run the Game" → Callahan "Drover" → "Into My Arms" → "Everybody Knows" →
+  Tindersticks → FJM "Nancy From Now On" → "You Want It Darker" → Orville Peck "Dead of Night."
+- **After midnight (28–31):** "Suspicious Minds" → "In Dreams" → "Wicked Game" → Leon Bridges
+  "Coming Home."
+- **Roadhouse (32–44):** Bo Diddley's "Who Do You Love" straight into Thorogood's cover (a
+  Recipe 11 pair) → Hound Dog Taylor → "Bad to the Bone" → T-Birds → Georgia Satellites →
+  Gary Clark Jr. → Larkin Poe → Black Keys → Seasick Steve → Reverend Horton Heat → "One
+  Bourbon, One Scotch, One Beer" (8½ minutes, the live-in-the-bar centerpiece) → Marcus King.
+- **Encore (45–47):** "Burning Love" → "Good Vibrations" → "Can't Help Falling in Love," which
+  is how Elvis closed his shows.
+
+**Verify notes.** 47/47 resolved on the first pass. Every match was spot-checked for title,
+album and year. Townes came back as the *Live at the Old Quarter* take, which is the one to
+have anyway. Tindersticks "City Sickness" is flagged explicit (a mild word). The discovery
+ledger logged 24 genuinely-new artists; `--new-only` skipped 7 that are already in your own
+listening (Fleet Foxes, Black Keys, Townes, etc.).
+
+**Cover:** a glowing chrome jukebox at the end of a wooden roadhouse, with the open door looking
+out onto a blue surf beach. It combines the roadhouse and the Beach Boys in one room (Occasion
+rule; palette amber / jukebox red / sea blue). Cloudflare, seed n/a. FLUX forged a large red
+signature bottom-right, so I cropped an 85% square from the top-left and upscaled it.
+
+**Tweaks:** it's long (2h50m). If it's for one sitting, trim the Cohen block (Tindersticks,
+FJM) and the Black Keys. To share it with Dad, flip it to public in the Spotify app first (the API
+can't), then send him the link. More in the same vein: Dion "The Wanderer," Del Shannon, Leonard
+Cohen's son Adam Cohen, Brian Wilson's *SMiLE*, Delbert McClinton.
+
+---
+
 ## 🤖 Christmas Time Is Here
 **Link:** https://open.spotify.com/playlist/1PNsa81Vu6FJu9EQ68tlRi
 **Built:** 2026-11-14 · **Recipe:** 13 — Occasion + 9 — Energy arc · **45 tracks · 2h16m**
